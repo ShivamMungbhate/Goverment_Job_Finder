@@ -214,6 +214,9 @@ SCHEME_CATEGORIES = [
 ]
 
 HELPLINES = [
+    {"service": "National Career Service (NCS) Jobs", "ministry": "Labour & Employment", "number": "1514", "portal": "https://www.ncs.gov.in", "hours": "Tue–Sun, 8:00 AM – 8:00 PM"},
+    {"service": "SSC (Staff Selection Commission)", "ministry": "DoPT / Central Govt", "number": "011-24363343", "portal": "https://ssc.gov.in", "hours": "Mon–Fri, 10:00 AM – 5:00 PM"},
+    {"service": "UPSC Candidate Facilitation Counter", "ministry": "Union Public Service Commission", "number": "011-23385271 / 23381125", "portal": "https://upsc.gov.in", "hours": "Working Days, 10:00 AM – 5:00 PM"},
     {"service": "PM-KISAN Samman Nidhi", "ministry": "Agriculture & Farmers Welfare", "number": "155261 / 1800-115-526", "portal": "https://pmkisan.gov.in", "hours": "Mon–Sat, 9:30 AM – 6:00 PM"},
     {"service": "Ayushman Bharat (PM-JAY)", "ministry": "Health & Family Welfare", "number": "14555", "portal": "https://beneficiary.nha.gov.in", "hours": "24 × 7 Toll-Free"},
     {"service": "One Nation One Ration Card (PDS)", "ministry": "Consumer Affairs & Food", "number": "1967 / 14445", "portal": "https://nfsa.gov.in", "hours": "24 × 7 Toll-Free"},
@@ -221,10 +224,78 @@ HELPLINES = [
     {"service": "PM Ujjwala Yojana (LPG)", "ministry": "Petroleum & Natural Gas", "number": "1906 / 1800-266-0300", "portal": "https://pmuy.gov.in", "hours": "24 × 7 Toll-Free"},
     {"service": "Senior Citizen Helpline (Elder Line)", "ministry": "Social Justice & Empowerment", "number": "14567", "portal": "https://socialjustice.gov.in", "hours": "8:00 AM – 8:00 PM Daily"},
     {"service": "Women Helpline (All India)", "ministry": "Women & Child Development", "number": "181", "portal": "https://wcd.nic.in", "hours": "24 × 7 Toll-Free"},
-    {"service": "National Consumer Helpline", "ministry": "Consumer Affairs", "number": "1915", "portal": "https://consumerhelpline.gov.in", "hours": "8:00 AM – 8:00 PM"},
-    {"service": "Cyber Fraud & Scam Reporting", "ministry": "Home Affairs (I4C)", "number": "1930", "portal": "https://cybercrime.gov.in", "hours": "24 × 7 Emergency"},
+    {"service": "Cyber Fraud & Fake Job Scam Reporting", "ministry": "Home Affairs (I4C)", "number": "1930", "portal": "https://cybercrime.gov.in", "hours": "24 × 7 Emergency"},
     {"service": "UIDAI (Aadhaar Services)", "ministry": "MeitY", "number": "1947", "portal": "https://myaadhaar.uidai.gov.in", "hours": "24 × 7 IVR / Support"}
 ]
+
+JOB_SECTORS = [
+    {"id": "ssc", "title": "SSC Exams", "hi": "कर्मचारी चयन आयोग", "examples": "CGL, CHSL, MTS, GD, CPO"},
+    {"id": "upsc", "title": "UPSC & Civil Services", "hi": "संघ लोक सेवा आयोग", "examples": "CSE (IAS/IPS), CDS, NDA, CAPF"},
+    {"id": "railways", "title": "Railways (RRB)", "hi": "भारतीय रेलवे भर्ती", "examples": "NTPC, ALP, Group D, JE"},
+    {"id": "banking", "title": "Banking & Insurance", "hi": "बैंकिंग एवं बीमा", "examples": "IBPS PO/Clerk, SBI, RBI, LIC"},
+    {"id": "defence", "title": "Defence Forces", "hi": "रक्षा सेवाएं", "examples": "Agniveer, AFCAT, Navy, Coast Guard"},
+    {"id": "state_psc", "title": "State PSC & Clerical", "hi": "राज्य लोक सेवा आयोग", "examples": "State PCS, Patwari, Lekhpal, RO/ARO"},
+    {"id": "police", "title": "Police & Paramilitary", "hi": "पुलिस एवं अर्धसैनिक बल", "examples": "Constable, SI, BSF, CRPF, CISF"},
+    {"id": "teaching", "title": "Teaching & Research", "hi": "शिक्षण एवं अनुसंधान", "examples": "CTET, KVS, NVS, DSSSB, UGC NET"},
+    {"id": "psu", "title": "PSU & Technical / Engg", "hi": "पी.एस.यू. एवं तकनीकी", "examples": "ISRO, DRDO, GATE PSUs, BHEL, NTPC"},
+    {"id": "postal", "title": "India Post & Apprentices", "hi": "डाक विभाग एवं अप्रेंटिस", "examples": "GDS, Postman, Railway/PSU Apprentice"}
+]
+
+OFFICIAL_JOB_PORTALS = [
+    {"name": "National Career Service (NCS)", "type": "Govt Job Portal", "description": "Central portal for govt & private vacancies, job fairs", "url": "https://www.ncs.gov.in"},
+    {"name": "Staff Selection Commission (SSC)", "type": "Official Board", "description": "OTR registration, CGL, CHSL, MTS & GD notifications", "url": "https://ssc.gov.in"},
+    {"name": "UPSC Official Portal", "type": "Official Board", "description": "Civil Services, NDA, CDS, CAPF & IES recruitment", "url": "https://upsc.gov.in"},
+    {"name": "Employment News (Rozgar Samachar)", "type": "Weekly Gazette", "description": "Official weekly central government vacancy publication", "url": "https://employmentnews.gov.in"},
+    {"name": "IBPS Recruitment Portal", "type": "Banking Board", "description": "Public sector bank PO, Clerk, SO & RRB exams", "url": "https://www.ibps.in"},
+    {"name": "Railway Recruitment Board (RRB)", "type": "Railways Board", "description": "Official CEN notifications, NTPC, ALP & Group D", "url": "https://www.rrbcdg.gov.in"},
+    {"name": "India Post GDS Online", "type": "Postal Jobs", "description": "Gramin Dak Sevak merit-based 10th pass recruitment", "url": "https://indiapostgdsonline.gov.in"},
+    {"name": "Join Indian Army", "type": "Defence Portal", "description": "Agniveer, NDA, TES & officer entry notifications", "url": "https://joinindianarmy.nic.in"}
+]
+
+JOB_PRESETS = {
+    "grad_ssc": {
+        "label": "Graduate Aspirant (SSC / Bank / UPSC, UP)",
+        "name": "Priya Verma",
+        "age": 24,
+        "gender": "Female",
+        "category": "OBC",
+        "disability": "None",
+        "state": "Uttar Pradesh",
+        "qualification": "Graduate",
+        "stream": "B.Sc / B.A / B.Com (Any Graduate)",
+        "job_scope": "Both Central & State",
+        "sectors": ["SSC Exams", "Banking & Insurance", "State PSC & Clerical", "Railways (RRB)"],
+        "extra_info": "Good at Quantitative Aptitude & English; preparing full-time."
+    },
+    "twelfth_defence": {
+        "label": "12th Pass Aspirant (Defence / SSC CHSL / Railways, Bihar)",
+        "name": "Rohit Yadav",
+        "age": 20,
+        "gender": "Male",
+        "category": "OBC",
+        "disability": "None",
+        "state": "Bihar",
+        "qualification": "Higher Secondary (12th)",
+        "stream": "Science (PCM)",
+        "job_scope": "Central Govt",
+        "sectors": ["Defence Forces", "SSC Exams", "Railways (RRB)", "Police & Paramilitary"],
+        "extra_info": "Physically fit, runs 5km daily, typing speed 35 WPM."
+    },
+    "tenth_gds": {
+        "label": "10th Pass Aspirant (India Post / Police / Group D, MH)",
+        "name": "Akash Kamble",
+        "age": 19,
+        "gender": "Male",
+        "category": "SC",
+        "disability": "None",
+        "state": "Maharashtra",
+        "qualification": "Matric (10th)",
+        "stream": "General / ITI",
+        "job_scope": "Both Central & State",
+        "sectors": ["India Post & Apprentices", "Police & Paramilitary", "Railways (RRB)", "SSC Exams"],
+        "extra_info": "Looking for quick-entry stable government post or apprenticeship."
+    }
+}
 
 FAQS = [
     {
@@ -302,8 +373,31 @@ class ChatRequest(BaseModel):
     message: str
     profile: Optional[Dict[str, Any]] = None
     report: Optional[Dict[str, Any]] = None
+    job_report: Optional[Dict[str, Any]] = None
     history: List[Dict[str, str]] = Field(default_factory=list)
     language: str = "en"
+
+
+class JobProfileRequest(BaseModel):
+    name: str = ""
+    age: int = Field(default=22, ge=14, le=65)
+    gender: str = "Male"
+    category: str = "General"
+    disability: str = "None"
+    state: str = "Uttar Pradesh"
+    qualification: str = "Graduate"
+    stream: str = ""
+    job_scope: str = "Both Central & State"
+    sectors: List[str] = Field(default_factory=list)
+    extra_info: str = ""
+    language: str = "en"
+
+
+class ExportJobsRequest(BaseModel):
+    profile: Dict[str, Any]
+    job_report: Dict[str, Any]
+    reference_id: str = "JOB-0000"
+    generated_at: str = ""
 
 
 class ExportRequest(BaseModel):
@@ -525,7 +619,7 @@ def _normalize_report(raw: Dict[str, Any], state: str) -> Dict[str, Any]:
     }
 
 
-app = FastAPI(title="Sahayak — Citizen Welfare & Scheme Advisory Portal", version="2.0.0")
+app = FastAPI(title="Sahayak — Government Jobs & Citizen Welfare Portal", version="2.1.0")
 
 STATIC_DIR = BASE_DIR / "static"
 STATIC_DIR.mkdir(exist_ok=True)
@@ -554,10 +648,265 @@ def get_config():
         "daily_needs": DAILY_NEEDS_OPTIONS,
         "presets": PRESETS,
         "categories": SCHEME_CATEGORIES,
+        "job_sectors": JOB_SECTORS,
+        "official_job_portals": OFFICIAL_JOB_PORTALS,
+        "job_presets": JOB_PRESETS,
         "helplines": HELPLINES,
         "faqs": FAQS,
         "ai_ready": bool(GEMINI_API_KEY)
     }
+
+
+def _format_job_profile_text(p: Dict[str, Any]) -> str:
+    return f"""=== CANDIDATE PROFILE ===
+Name: {p.get('name') or 'Candidate'}
+Age: {p.get('age')}
+Gender: {p.get('gender')}
+Reservation Category: {p.get('category')}
+PwBD / Disability Status: {p.get('disability')}
+Domicile State / UT: {p.get('state')}
+Highest Qualification: {p.get('qualification')}
+Degree / Stream / Trade: {p.get('stream') or 'General'}
+Preferred Scope: {p.get('job_scope')}
+Preferred Sectors: {', '.join(p.get('sectors') or []) if p.get('sectors') else 'Open to all eligible government sectors'}
+Additional Skills / Notes (NCC, typing, fitness, experience): {p.get('extra_info') or 'None specified'}
+"""
+
+
+def _normalize_job_report(raw: Dict[str, Any], state: str) -> Dict[str, Any]:
+    def norm_jobs(items: Any) -> List[Dict[str, Any]]:
+        if not isinstance(items, list):
+            return []
+        out = []
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            steps = item.get("selection_process", [])
+            if isinstance(steps, str):
+                steps = [s.strip() for s in steps.split(",") if s.strip()]
+            out.append({
+                "title": str(item.get("title", "Government Post")).strip(),
+                "organization": str(item.get("organization", "Government of India")).strip(),
+                "sector": str(item.get("sector", "General")).strip(),
+                "pay_level_and_salary": str(item.get("pay_level_and_salary", "As per 7th CPC")).strip(),
+                "age_limit_note": str(item.get("age_limit_note", "")).strip(),
+                "qualification_match": str(item.get("qualification_match", "")).strip(),
+                "selection_process": [str(s).strip() for s in steps if str(s).strip()],
+                "exam_window": str(item.get("exam_window", "Annual notification cycle")).strip(),
+                "application_fee": str(item.get("application_fee", "₹0–₹100 (exemptions apply)")).strip(),
+                "official_portal": str(item.get("official_portal", "https://www.ncs.gov.in")).strip(),
+                "preparation_tip": str(item.get("preparation_tip", "")).strip(),
+                "urgency": str(item.get("urgency", "Regular")).strip()
+            })
+        return out
+
+    summary = raw.get("candidate_summary") if isinstance(raw.get("candidate_summary"), dict) else {}
+    return {
+        "state_name": str(raw.get("state_name") or state),
+        "candidate_summary": {
+            "age_relaxation_note": str(summary.get("age_relaxation_note", "Standard General limits apply")).strip(),
+            "highest_pay_tier": str(summary.get("highest_pay_tier", "Group B / C")).strip(),
+            "eligible_levels": str(summary.get("eligible_levels", "Central & State Recruitment")).strip(),
+            "summary_text": str(summary.get("summary_text", "")).strip()
+        },
+        "eligible_central_jobs": norm_jobs(raw.get("eligible_central_jobs")),
+        "eligible_state_jobs": norm_jobs(raw.get("eligible_state_jobs")),
+        "apprenticeships_and_contracts": norm_jobs(raw.get("apprenticeships_and_contracts")),
+        "official_job_portals": raw.get("official_job_portals") if isinstance(raw.get("official_job_portals"), list) else OFFICIAL_JOB_PORTALS[:4],
+        "next_90_day_plan": raw.get("next_90_day_plan") if isinstance(raw.get("next_90_day_plan"), list) else [],
+        "common_mistakes": raw.get("common_mistakes") if isinstance(raw.get("common_mistakes"), list) else [],
+        "closing_message": str(raw.get("closing_message") or "Consistent preparation and official tracking unlock government careers. All the best!").strip()
+    }
+
+
+@app.post("/api/find-jobs")
+def find_jobs(profile: JobProfileRequest):
+    p = profile.model_dump()
+    profile_text = _format_job_profile_text(p)
+    lang_note = (
+        "Write descriptive explanations, tips, and roadmap steps in simple Hindi (Devanagari script) keeping official exam names, pay levels, and URLs in English."
+        if p.get("language") == "hi"
+        else "Write in clear, crisp English with practical Indian recruitment terminology (7th CPC pay levels, OTR, Tier-1/Tier-2, DV, category relaxation)."
+    )
+
+    system_instruction = f"""You are Sahayak, an expert Indian Government Jobs & Recruitment Career Advisor.
+Analyze the candidate's age, category (apply real Government of India age relaxations: OBC +3 yrs, SC/ST +5 yrs, PwBD +10/+13/+15 yrs, female/widow relaxations where applicable), disability status, qualification, stream, and domicile state ({p.get('state')}).
+
+Return ONLY valid JSON matching the exact schema below. Do not add markdown fences or extra text.
+
+Important accuracy rules:
+1. Only recommend exams/posts the candidate is ACTUALLY age-eligible and qualification-eligible for RIGHT NOW (or clearly explain why in age_limit_note). For example, do not suggest NDA if age > 19.5, and do not suggest UPSC CSE if not Graduate.
+2. Include 5 to 7 Central government exams/posts in eligible_central_jobs, 3 to 5 state-specific exams/posts for {p.get('state')} in eligible_state_jobs, and 2 to 3 apprenticeships/GDS/immediate entry tracks in apprenticeships_and_contracts.
+3. Give realistic 7th CPC Pay Level and gross salary range (e.g., "Level 7: ₹44,900 – ₹1,42,400 basic (approx. ₹68k–₹78k/mo gross)").
+4. Use ONLY genuine official recruitment portals (.gov.in, .nic.in, ibps.in, sbi.co.in, etc.) — never third-party spam sites.
+5. Current month/year: {datetime.now().strftime('%B %Y')}. Mention typical annual notification windows and advise confirming live dates on official boards.
+6. Include 5 actionable steps in next_90_day_plan (e.g. OTR registration on ssc.gov.in / upsc.gov.in / ncs.gov.in, category certificate validity, syllabus & mock tests) and 3 to 4 common_mistakes (fake job SMS/WhatsApp scams, paying bribes, wrong photo/signature dimensions, expired OBC-NCL/EWS certificates).
+7. {lang_note}
+
+Required JSON schema:
+{{
+  "state_name": "{p.get('state')}",
+  "candidate_summary": {{
+    "age_relaxation_note": "e.g. OBC (+3 yrs Central relaxation applied)",
+    "highest_pay_tier": "e.g. Level 7–10 (Group A/B)",
+    "eligible_levels": "e.g. SSC CGL/CHSL, IBPS, State PCS",
+    "summary_text": "One clear sentence summarizing their strongest government career matches"
+  }},
+  "eligible_central_jobs": [
+    {{
+      "title": "Exam / Post name",
+      "organization": "Recruiting board / ministry",
+      "sector": "SSC | UPSC | Railways | Banking | Defence | Police | Teaching | PSU | Postal",
+      "pay_level_and_salary": "Pay level & realistic monthly salary range",
+      "age_limit_note": "Age limit including candidate's category relaxation & eligibility status",
+      "qualification_match": "How candidate's qualification satisfies this post",
+      "selection_process": ["Tier-1 CBT", "Tier-2", "Document Verification"],
+      "exam_window": "Typical annual notification & exam window",
+      "application_fee": "Fee for candidate's category/gender",
+      "official_portal": "https://ssc.gov.in",
+      "preparation_tip": "Concrete preparation advice",
+      "urgency": "High | Medium | Regular"
+    }}
+  ],
+  "eligible_state_jobs": [
+    {{
+      "title": "State exam / post name",
+      "organization": "State PSC / Board",
+      "sector": "State PSC | Police | Teaching | Health | Clerical",
+      "pay_level_and_salary": "Pay scale & monthly range",
+      "age_limit_note": "State age limit note",
+      "qualification_match": "Qualification match",
+      "selection_process": ["Prelims", "Mains", "Interview / DV"],
+      "exam_window": "Typical cycle",
+      "application_fee": "Fee note",
+      "official_portal": "https://statepsc.gov.in",
+      "preparation_tip": "Concrete tip",
+      "urgency": "High | Medium | Regular"
+    }}
+  ],
+  "apprenticeships_and_contracts": [
+    {{
+      "title": "Apprenticeship / GDS / Entry post",
+      "organization": "Organization",
+      "sector": "Apprenticeship | Postal | PSU | NCS",
+      "pay_level_and_salary": "Stipend / TRCA / salary",
+      "age_limit_note": "Age range",
+      "qualification_match": "Qualification match",
+      "selection_process": ["Merit / CBT", "DV"],
+      "exam_window": "Notification cycle",
+      "application_fee": "Fee note",
+      "official_portal": "https://www.ncs.gov.in",
+      "preparation_tip": "Tip",
+      "urgency": "High | Medium | Regular"
+    }}
+  ],
+  "official_job_portals": [
+    {{
+      "name": "Portal name",
+      "type": "Official Board | Job Portal",
+      "description": "What to register/check",
+      "url": "https://ssc.gov.in"
+    }}
+  ],
+  "next_90_day_plan": [
+    {{
+      "phase": "Week 1–2",
+      "title": "Step headline",
+      "description": "Specific action item"
+    }}
+  ],
+  "common_mistakes": [
+    {{
+      "title": "Scam / mistake warning",
+      "description": "Why candidates get rejected or scammed",
+      "tip": "How to stay safe"
+    }}
+  ],
+  "closing_message": "Encouraging closing message"
+}}"""
+
+    raw_text = _call_gemini(
+        system_instruction=system_instruction,
+        contents=[{"role": "user", "parts": [{"text": profile_text}]}],
+        json_mode=True,
+        temperature=0.2,
+        max_tokens=8192
+    )
+
+    try:
+        parsed = _extract_json(raw_text)
+    except Exception as exc:
+        raise HTTPException(
+            status_code=502,
+            detail=f"Received unexpected format from AI job advisor. Please try again. ({exc})"
+        )
+
+    normalized = _normalize_job_report(parsed, p.get("state", "India"))
+    return {
+        "reference_id": f"JOB-{datetime.now().year}-{''.join(random.choices(string.digits, k=6))}",
+        "generated_at": datetime.now().strftime("%d %b %Y, %I:%M %p IST"),
+        "source": "Sahayak AI Recruitment Engine",
+        "candidate_name": p.get("name") or "Candidate",
+        "state": p.get("state"),
+        "job_report": normalized
+    }
+
+
+@app.post("/api/export-jobs-markdown", response_class=PlainTextResponse)
+def export_jobs_markdown(req: ExportJobsRequest):
+    r = req.job_report
+    p = req.profile
+    lines = [
+        "# SAHAYAK — Government Jobs & Recruitment Advisory Report",
+        f"**Reference ID:** {req.reference_id}  ",
+        f"**Generated On:** {req.generated_at or datetime.now().strftime('%d %b %Y, %I:%M %p IST')}  ",
+        f"**Candidate:** {p.get('name') or 'Candidate'} | **Age:** {p.get('age')} | **Category:** {p.get('category')}  ",
+        f"**Qualification:** {p.get('qualification')} ({p.get('stream') or 'General'}) | **State:** {p.get('state')}",
+        "",
+        "---",
+        ""
+    ]
+    s = r.get("candidate_summary", {})
+    lines.extend([
+        "## Eligibility Summary",
+        f"- **Age Relaxation:** {s.get('age_relaxation_note', '')}",
+        f"- **Pay Scale Tier:** {s.get('highest_pay_tier', '')}",
+        f"- **Eligible Levels:** {s.get('eligible_levels', '')}",
+        "",
+        s.get("summary_text", ""),
+        ""
+    ])
+
+    def write_jobs(heading: str, items: List[Dict[str, Any]]):
+        if not items:
+            return
+        lines.append(f"## {heading}")
+        lines.append("")
+        for j in items:
+            lines.append(f"### {j.get('title')} — {j.get('organization')}")
+            lines.append(f"- **Sector:** {j.get('sector')} | **Pay:** {j.get('pay_level_and_salary')}")
+            lines.append(f"- **Age & Eligibility:** {j.get('age_limit_note')}")
+            lines.append(f"- **Selection Process:** {' → '.join(j.get('selection_process', []))}")
+            lines.append(f"- **Notification Window:** {j.get('exam_window')} | **Fee:** {j.get('application_fee')}")
+            lines.append(f"- **Official Portal:** {j.get('official_portal')}")
+            if j.get("preparation_tip"):
+                lines.append(f"- **Tip:** {j.get('preparation_tip')}")
+            lines.append("")
+
+    write_jobs("Central Government Exams & Jobs", r.get("eligible_central_jobs", []))
+    write_jobs(f"State Government Jobs ({r.get('state_name', '')})", r.get("eligible_state_jobs", []))
+    write_jobs("Apprenticeships, GDS & Immediate Entry", r.get("apprenticeships_and_contracts", []))
+
+    if r.get("next_90_day_plan"):
+        lines.append("## 90-Day Action & Preparation Roadmap")
+        lines.append("")
+        for i, step in enumerate(r["next_90_day_plan"], 1):
+            lines.append(f"{i}. **[{step.get('phase', 'Step')}] {step.get('title')}:** {step.get('description')}")
+        lines.append("")
+
+    lines.append("---")
+    lines.append("> Disclaimer: Recruitment dates, vacancies, and cutoffs change per official gazette notifications. Always verify and apply only on official `.gov.in` / `.nic.in` / board websites.")
+    return "\n".join(lines)
 
 
 @app.post("/api/find-schemes")
@@ -718,14 +1067,23 @@ def ask_sahayak(req: ChatRequest):
             f"- State Schemes: {', '.join(state_names) or 'None yet'}\n"
             f"- Worth Checking: {', '.join(might_names) or 'None yet'}"
         )
+    if req.job_report:
+        c_jobs = [j.get("title") for j in req.job_report.get("eligible_central_jobs", []) if j.get("title")]
+        s_jobs = [j.get("title") for j in req.job_report.get("eligible_state_jobs", []) if j.get("title")]
+        context_blocks.append(
+            "MATCHED GOVERNMENT JOBS & EXAMS:\n"
+            f"- Central Exams/Posts: {', '.join(c_jobs) or 'None yet'}\n"
+            f"- State Jobs: {', '.join(s_jobs) or 'None yet'}"
+        )
 
     lang_hint = "Reply in simple Hindi (Devanagari) unless the user writes in English." if req.language == "hi" else "Match the user's language (English, Hindi, or Hinglish)."
     system_instruction = (
-        "You are Sahayak, the official-style 24x7 AI citizen helpdesk advisor for Indian government schemes. "
-        "Give practical, concise, accurate answers with exact steps, required documents, official .gov.in portals, and toll-free helplines. "
-        "Warn citizens against middlemen/bribes/OTP scams when relevant. Use short bullet points for readability. "
+        "You are Sahayak, the official-style 24x7 AI advisor for BOTH Indian Government Jobs/Recruitment (SSC, UPSC, Railways, Banking, Defence, Police, State PSC, Teaching, PSU, India Post GDS, NCS) "
+        "AND Government Welfare Schemes/Subsidies. "
+        "Give practical, concise, accurate answers with exact eligibility rules, category age relaxations, pay levels, syllabus/preparation tips, required documents, official .gov.in portals, and toll-free helplines. "
+        "Warn citizens against fake job SMS/WhatsApp scams, bribes, middlemen, and OTP fraud when relevant. Use short bullet points for readability. "
         f"{lang_hint}\n\n"
-        + ("\n\n".join(context_blocks) if context_blocks else "No citizen profile loaded yet; still answer generally and invite them to complete the Eligibility Finder for personalized matches.")
+        + ("\n\n".join(context_blocks) if context_blocks else "No profile loaded yet; still answer generally and invite them to use the Govt Jobs Finder or Scheme Eligibility Finder for personalized matches.")
     )
 
     contents: List[Dict[str, Any]] = []
@@ -744,6 +1102,126 @@ def ask_sahayak(req: ChatRequest):
         max_tokens=2048
     )
     return {"reply": reply}
+
+
+ALLOWED_NAV_VIEWS = {"home", "jobs", "profile", "eligibility", "report", "documents", "assistant", "helpdesk"}
+ALLOWED_JOB_PRESETS = {"grad_ssc", "twelfth_defence", "tenth_gds"}
+ALLOWED_SCHEME_PRESETS = {"ramesh_farmer", "sunita_widow", "aarav_student"}
+
+
+class SiteChatRequest(BaseModel):
+    message: str
+    current_view: str = "home"
+    has_scheme_report: bool = False
+    has_job_report: bool = False
+    history: List[Dict[str, str]] = Field(default_factory=list)
+    language: str = "en"
+
+
+@app.post("/api/site-chat")
+def site_chat(req: SiteChatRequest):
+    if not req.message.strip():
+        raise HTTPException(status_code=400, detail="Message cannot be empty.")
+
+    lang_hint = (
+        "Reply in simple Hindi (Devanagari script) unless the user asks in English."
+        if req.language == "hi"
+        else "Match the user's language (English, Hindi, or Hinglish)."
+    )
+
+    system_instruction = f"""You are Sahayak Guide, the built-in website navigation assistant (floating chatbot) on the SAHAYAK Government Jobs & Citizen Welfare Portal.
+Your primary mission is to help visitors immediately find WHERE anything is on this website, guide them step-by-step if they are confused, and answer quick questions about government jobs, welfare schemes, official portals, or helplines.
+
+EXACT WEBSITE MAP (only reference real sections & features that exist below):
+1. view="home" ("Home"): Hero banner with Quick Start form, Job Demo pills, Government Job Sectors strip (10 sectors), Welfare Scheme Categories grid (8 categories), How Portal Works timeline, and Official National Services links.
+2. view="jobs" ("Govt Jobs Finder"): Find eligible Central & State government exams/posts (SSC, UPSC, Railways RRB, Banking IBPS/SBI, Defence, State PSC, Police, Teaching, PSU, India Post GDS, Apprenticeships). Applies real OBC/SC/ST/EWS/PwBD age relaxation rules. Features: Quick Job-Seeker Demos, "Sync from Citizen Profile" button, Preferred Sectors tiles, filter tabs (All / Central / State / Apprentice / Saved), search bar, 90-Day Preparation Roadmap checklist, Fake Job Scam Alerts, "Download .md", "Print Job Plan", and Always-Active Official Recruitment Portals (ssc.gov.in, upsc.gov.in, ncs.gov.in, ibps.in, rrbcdg.gov.in, indiapostgdsonline.gov.in, joinindianarmy.nic.in, employmentnews.gov.in).
+3. view="profile" ("Profile & e-Card"): Enter Applicant Name, Mobile, Email, Govt ID Type (Aadhaar/PAN/Voter ID/Ration/Passport/DL), ID Number, and optional local Photo upload. Generates the live **e-Sahayak Digital Benefits Card** with deterministic barcode, "Download Card (PNG)" button, and "Print e-Card" button.
+4. view="eligibility" ("Scheme Finder"): 5-step guided wizard for Welfare Schemes:
+   - Step 1: Personal & Demographics (Age, Gender, Category, Religion, Disability, Marital Status)
+   - Step 2: Location & Ration (State/UT, District, Rural/Urban/Tribal, BPL, Ration Card)
+   - Step 3: Financial & Housing (Annual Income with quick slab chips, Land, Home, Bank, Jan Dhan)
+   - Step 4: Education & Work (Qualification, Studying, conditional Farmer & MSME fields)
+   - Step 5: Family & 12 Daily Life Needs → Submit "Find Eligible Schemes (Dhoondhein Schemes)".
+5. view="report" ("Scheme Report"): Displays the generated welfare scheme report (Reference ID, Monthly/Annual/Insurance KPIs, Central & State scheme cards, filter tabs & search, Save/Bookmark button, Daily/Monthly Entitlements, Urgent Action Checklist, Scam Warnings, Official Portals, "Download .md", "Print Official Report").
+6. view="documents" ("Documents"): Consolidated Document Readiness Checklist auto-generated from the user's Scheme Report, with browser-saved checkboxes + guides for Income/Caste/Residence, Aadhaar DBT bank seeding, and UDID Disability Card.
+7. view="assistant" ("Ask Sahayak (AI)"): Full-page 24x7 deep Q&A desk for detailed syllabus, 60-day prep plans, or multi-turn scheme questions.
+8. view="helpdesk" ("Helpdesk"): National Toll-Free Helpline Directory (NCS 1514, SSC, UPSC, PM-KISAN 155261, Ayushman 14555, Ration 1967, NSP, Ujjwala 1906, Elder Line 14567, Women 181, Cybercrime/Fake Job Fraud 1930, UIDAI 1947) and FAQ accordion.
+
+TOP UTILITY BAR CONTROLS:
+- "Skip to Main Content", Text resize buttons (A- / A / A+), High-Contrast toggle button, Language switch (English / हिन्दी), and top navbar "Load Sample Profile..." dropdown.
+
+NO LOGIN / NO API KEY NEEDED: Everything works automatically and free of cost.
+
+Current user location on website: view="{req.current_view}"
+Has Scheme Report generated: {req.has_scheme_report}
+Has Job Report generated: {req.has_job_report}
+
+Return ONLY valid JSON matching this schema (no markdown fences):
+{{
+  "reply": "Clear, friendly, concise answer (2-4 sentences or short lines) telling them EXACTLY where to go and what to click. {lang_hint}",
+  "actions": [
+    {{"label": "Short button label", "type": "view | job_preset | scheme_preset | lang | contrast | url", "target": "valid target"}}
+  ]
+}}
+
+Allowed targets:
+- For type="view": one of home, jobs, profile, eligibility, report, documents, assistant, helpdesk
+- For type="job_preset": one of grad_ssc, twelfth_defence, tenth_gds
+- For type="scheme_preset": one of ramesh_farmer, sunita_widow, aarav_student
+- For type="lang": en or hi
+- For type="contrast": toggle
+- For type="url": genuine official https://... (.gov.in / .nic.in / ibps.in) URL
+
+Provide 1 to 3 genuinely helpful action buttons whenever relevant."""
+
+    contents: List[Dict[str, Any]] = []
+    for item in req.history[-6:]:
+        role = "model" if item.get("role") == "assistant" else "user"
+        text = str(item.get("content", "")).strip()
+        if text:
+            contents.append({"role": role, "parts": [{"text": text}]})
+    contents.append({"role": "user", "parts": [{"text": req.message.strip()}]})
+
+    raw = _call_gemini(
+        system_instruction=system_instruction,
+        contents=contents,
+        json_mode=True,
+        temperature=0.25,
+        max_tokens=1024
+    )
+
+    try:
+        parsed = _extract_json(raw)
+        reply = str(parsed.get("reply", "")).strip() or "Use the navigation bar at the top to open Govt Jobs Finder, Profile & e-Card, Scheme Finder, Documents, or Helpdesk."
+        raw_actions = parsed.get("actions", [])
+    except Exception:
+        reply = raw.strip()
+        raw_actions = []
+
+    safe_actions = []
+    if isinstance(raw_actions, list):
+        for act in raw_actions[:3]:
+            if not isinstance(act, dict):
+                continue
+            atype = str(act.get("type", "")).strip()
+            target = str(act.get("target", "")).strip()
+            label = str(act.get("label", "")).strip()[:40]
+            if not label or not target:
+                continue
+            if atype == "view" and target in ALLOWED_NAV_VIEWS:
+                safe_actions.append({"label": label, "type": atype, "target": target})
+            elif atype == "job_preset" and target in ALLOWED_JOB_PRESETS:
+                safe_actions.append({"label": label, "type": atype, "target": target})
+            elif atype == "scheme_preset" and target in ALLOWED_SCHEME_PRESETS:
+                safe_actions.append({"label": label, "type": atype, "target": target})
+            elif atype == "lang" and target in ("en", "hi"):
+                safe_actions.append({"label": label, "type": atype, "target": target})
+            elif atype == "contrast":
+                safe_actions.append({"label": label, "type": atype, "target": "toggle"})
+            elif atype == "url" and re.match(r"^https://[a-zA-Z0-9.-]+", target):
+                safe_actions.append({"label": label, "type": atype, "target": target})
+
+    return {"reply": reply, "actions": safe_actions}
 
 
 @app.post("/api/export-markdown", response_class=PlainTextResponse)

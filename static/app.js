@@ -19,19 +19,26 @@
       ai_desk: 'AI Welfare Desk',
       ai_online: 'Online • 24×7',
       nav_home: 'Home',
-      nav_profile: 'Applicant Profile & e-Card',
-      nav_eligibility: 'Eligibility Finder',
-      nav_report: 'My Scheme Report',
-      nav_documents: 'Document Checklist',
+      nav_jobs: 'Govt Jobs Finder',
+      nav_profile: 'Profile & e-Card',
+      nav_eligibility: 'Scheme Finder',
+      nav_report: 'Scheme Report',
+      nav_documents: 'Documents',
       nav_assistant: 'Ask Sahayak (AI)',
-      nav_helpdesk: 'Helpdesk & FAQs',
-      hero_eyebrow: 'UNIFIED WELFARE DISCOVERY • आपका हक, आपके द्वार',
-      hero_title: 'Find Central & State Government Schemes Tailored to Your Family',
-      hero_desc: 'Enter your household profile once and receive a structured advisory report covering direct cash transfers, subsidies, pensions, scholarships, healthcare coverage, required documents, official portals, and weekly action steps.',
-      cta_start: 'Start Eligibility Check →',
-      cta_card: 'Generate e-Sahayak Card',
+      nav_helpdesk: 'Helpdesk',
+      hero_eyebrow: 'GOVT JOBS & WELFARE PORTAL • रोजगार और कल्याण एक स्थान पर',
+      hero_title: 'Find Eligible Government Jobs & Welfare Schemes Tailored to You',
+      hero_desc: 'Match your age, category relaxation, qualification, and state against Central & State government exams (SSC, UPSC, Railways, Banking, Defence, State PSC, Police, India Post) plus welfare schemes, subsidies, and official portals.',
+      cta_jobs: 'Find Govt Jobs & Exams →',
+      cta_start: 'Find Welfare Schemes',
+      cta_card: 'e-Sahayak Card',
       cta_ask: 'Ask Sahayak AI',
-      try_demo: 'Try instant demo profile:',
+      try_demo: 'Quick job demo:',
+      job_sec_heading: 'Browse Government Job Sectors',
+      job_sec_sub: 'Click any recruitment sector to match exams & vacancies with your age, category, and qualification.',
+      open_jobs_finder: 'Open Govt Jobs Finder →',
+      jobs_heading: 'Government Jobs & Recruitment Eligibility Finder',
+      jobs_sub: 'Find Central & State government exams, posts, and apprenticeships you are age- and qualification-eligible for—with real reservation age relaxation and official board links.',
       quick_tag: 'QUICK START',
       quick_title: 'Check Your Entitlements',
       label_state: 'Select State / UT',
@@ -79,19 +86,26 @@
       ai_desk: 'AI कल्याण डेस्क',
       ai_online: 'ऑनलाइन • 24×7',
       nav_home: 'मुख्य पृष्ठ',
-      nav_profile: 'आवेदक प्रोफ़ाइल व ई-कार्ड',
-      nav_eligibility: 'पात्रता जांच',
-      nav_report: 'मेरी योजना रिपोर्ट',
-      nav_documents: 'दस्तावेज़ सूची',
+      nav_jobs: 'सरकारी नौकरी खोज',
+      nav_profile: 'प्रोफ़ाइल व ई-कार्ड',
+      nav_eligibility: 'योजना खोज',
+      nav_report: 'योजना रिपोर्ट',
+      nav_documents: 'दस्तावेज़',
       nav_assistant: 'सहायक से पूछें (AI)',
-      nav_helpdesk: 'हेल्पडेस्क व FAQ',
-      hero_eyebrow: 'एकीकृत कल्याण खोज • आपका हक, आपके द्वार',
-      hero_title: 'अपने परिवार के लिए केंद्र और राज्य सरकार की सभी योजनाएं खोजें',
-      hero_desc: 'एक बार अपने परिवार की जानकारी भरें और पाएं सीधी नकद सहायता, सब्सिडी, पेंशन, छात्रवृत्ति, स्वास्थ्य बीमा, ज़रूरी दस्तावेज़ और आधिकारिक पोर्टल लिंक।',
-      cta_start: 'पात्रता जांच शुरू करें →',
-      cta_card: 'ई-सहायक कार्ड बनाएं',
+      nav_helpdesk: 'हेल्पडेस्क',
+      hero_eyebrow: 'सरकारी नौकरी व कल्याण पोर्टल • रोजगार और कल्याण एक साथ',
+      hero_title: 'अपनी योग्यता के अनुसार सरकारी नौकरियां और योजनाएं खोजें',
+      hero_desc: 'अपनी उम्र, वर्ग छूट, योग्यता और राज्य के अनुसार SSC, UPSC, रेलवे, बैंकिंग, रक्षा, राज्य PSC, पुलिस व इंडिया पोस्ट भर्तियां तथा सरकारी कल्याण योजनाएं एक ही जगह देखें।',
+      cta_jobs: 'सरकारी नौकरी खोजें →',
+      cta_start: 'कल्याण योजनाएं खोजें',
+      cta_card: 'ई-सहायक कार्ड',
       cta_ask: 'सहायक AI से पूछें',
-      try_demo: 'डेमो प्रोफ़ाइल आज़माएं:',
+      try_demo: 'त्वरित जॉब डेमो:',
+      job_sec_heading: 'सरकारी नौकरी क्षेत्र चुनें',
+      job_sec_sub: 'अपनी उम्र, वर्ग और शिक्षा के अनुसार योग्य परीक्षाएं देखने के लिए कोई भी क्षेत्र चुनें।',
+      open_jobs_finder: 'नौकरी खोज खोलें →',
+      jobs_heading: 'सरकारी नौकरी एवं भर्ती पात्रता खोज',
+      jobs_sub: 'वर्ग अनुसार आयु छूट और आधिकारिक बोर्ड लिंक के साथ केंद्र व राज्य की सभी योग्य सरकारी परीक्षाएं खोजें।',
       quick_tag: 'त्वरित शुरुआत',
       quick_title: 'अपनी पात्रता जांचें',
       label_state: 'राज्य / केंद्र शासित प्रदेश चुनें',
@@ -151,12 +165,20 @@
     photoDataUrl: DEFAULT_AVATAR,
     activeReport: null,
     activeProfile: null,
+    activeJobReport: null,
+    activeJobProfile: null,
     reportFilter: 'all',
     reportSearch: '',
+    jobFilter: 'all',
+    jobSearch: '',
     savedSchemes: JSON.parse(localStorage.getItem('sahayak_saved_schemes') || '[]'),
+    savedJobs: JSON.parse(localStorage.getItem('sahayak_saved_jobs') || '[]'),
     checkedActions: JSON.parse(localStorage.getItem('sahayak_checked_actions') || '{}'),
+    checkedJobPlan: JSON.parse(localStorage.getItem('sahayak_checked_job_plan') || '{}'),
     checkedDocs: JSON.parse(localStorage.getItem('sahayak_checked_docs') || '{}'),
-    chatHistory: []
+    chatHistory: [],
+    siteBotHistory: [],
+    currentView: 'home'
   };
 
   const $ = (id) => document.getElementById(id);
@@ -197,6 +219,7 @@
   }
 
   function navigateTo(viewId) {
+    state.currentView = viewId;
     document.querySelectorAll('.view').forEach((v) => v.classList.remove('active'));
     document.querySelectorAll('.nav-item').forEach((b) => b.classList.remove('active'));
     const target = $(`view-${viewId}`);
@@ -839,10 +862,14 @@
       ? (state.activeReport.report.definitely_qualified?.length || 0) +
         (state.activeReport.report.state_specific?.length || 0)
       : 0;
+    const jobCount = state.activeJobReport
+      ? (state.activeJobReport.job_report.eligible_central_jobs?.length || 0) +
+        (state.activeJobReport.job_report.eligible_state_jobs?.length || 0)
+      : 0;
     box.innerHTML = `
-      <strong>Applicant:</strong> ${esc(p.applier_name || 'Citizen')}<br/>
-      <strong>Location:</strong> ${esc(p.state)} (${esc(p.area_type)})<br/>
-      <strong>Income:</strong> ${formatINR(p.income)} / yr<br/>
+      <strong>Applicant:</strong> ${esc(state.activeJobProfile?.name || p.applier_name || 'Citizen')}<br/>
+      <strong>Location:</strong> ${esc(state.activeJobProfile?.state || p.state)}<br/>
+      <strong>Matched Govt Jobs:</strong> ${jobCount ? `${jobCount} exams loaded` : 'Pending search'}<br/>
       <strong>Matched Schemes:</strong> ${count ? `${count} schemes loaded` : 'Pending assessment'}
     `;
   }
@@ -905,6 +932,7 @@
           message: msg,
           profile: state.activeProfile || collectProfile(),
           report: state.activeReport?.report || null,
+          job_report: state.activeJobReport?.job_report || null,
           history: state.chatHistory.slice(-8),
           language: state.language
         })
@@ -954,8 +982,45 @@
     const stateOpts = cfg.states.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
     $('qs-state').innerHTML = stateOpts;
     $('f-state').innerHTML = stateOpts;
+    $('j-state').innerHTML = stateOpts;
     $('qs-state').value = 'Uttar Pradesh';
     $('f-state').value = 'Uttar Pradesh';
+    $('j-state').value = 'Uttar Pradesh';
+
+    $('home-job-sectors-grid').innerHTML = (cfg.job_sectors || [])
+      .map(
+        (s) => `
+      <button type="button" class="job-sector-card" data-job-sector-home="${esc(s.title)}">
+        <h3>${esc(s.title)}</h3>
+        <div class="cat-hi">${esc(s.hi)}</div>
+        <div class="cat-examples">${esc(s.examples)}</div>
+      </button>`
+      )
+      .join('');
+
+    $('job-sectors-grid').innerHTML = (cfg.job_sectors || [])
+      .map(
+        (s) => `
+      <label class="need-tile">
+        <input type="checkbox" value="${esc(s.title)}" />
+        <div>
+          <div class="need-label">${esc(s.title)}</div>
+          <div class="need-hi">${esc(s.examples)}</div>
+        </div>
+      </label>`
+      )
+      .join('');
+
+    $('static-job-portals-grid').innerHTML = (cfg.official_job_portals || [])
+      .map(
+        (p) => `
+      <a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener noreferrer" class="portal-link-card">
+        <strong>${esc(p.name)}</strong>
+        <span>${esc(p.description)}</span>
+        <span class="ext-url">${esc(p.type)} &#8599;</span>
+      </a>`
+      )
+      .join('');
 
     const presetOpts = Object.entries(cfg.presets)
       .map(([k, v]) => `<option value="${esc(k)}">${esc(v.label)}</option>`)
@@ -1019,6 +1084,313 @@
       .join('');
   }
 
+  function getSelectedJobSectors() {
+    return Array.from(document.querySelectorAll('#job-sectors-grid input[type="checkbox"]:checked')).map((el) => el.value);
+  }
+
+  function setSelectedJobSectors(sectors) {
+    const set = new Set(sectors || []);
+    document.querySelectorAll('#job-sectors-grid input[type="checkbox"]').forEach((el) => {
+      el.checked = set.has(el.value);
+      el.closest('.need-tile').classList.toggle('selected', el.checked);
+    });
+  }
+
+  function collectJobProfile() {
+    return {
+      name: $('j-name').value.trim(),
+      age: Number($('j-age').value || 22),
+      gender: $('j-gender').value,
+      category: $('j-category').value,
+      disability: $('j-disability').value,
+      state: $('j-state').value,
+      qualification: $('j-qual').value,
+      stream: $('j-stream').value.trim(),
+      job_scope: $('j-scope').value,
+      sectors: getSelectedJobSectors(),
+      extra_info: $('j-extra').value.trim(),
+      language: state.language
+    };
+  }
+
+  function loadJobPreset(key, openView = true) {
+    const preset = state.config?.job_presets?.[key];
+    if (!preset) return;
+    $('j-name').value = preset.name || '';
+    $('j-age').value = preset.age ?? 22;
+    $('j-gender').value = preset.gender || 'Male';
+    $('j-category').value = preset.category || 'General';
+    $('j-disability').value = preset.disability || 'None';
+    $('j-state').value = preset.state || 'Uttar Pradesh';
+    $('j-qual').value = preset.qualification || 'Graduate';
+    $('j-stream').value = preset.stream || '';
+    $('j-scope').value = preset.job_scope || 'Both Central & State';
+    $('j-extra').value = preset.extra_info || '';
+    setSelectedJobSectors(preset.sectors || []);
+    toast(`Loaded job-seeker demo: ${preset.name}`, 'success');
+    if (openView) navigateTo('jobs');
+  }
+
+  function syncJobFormFromCitizenProfile() {
+    const p = collectProfile();
+    if (p.applier_name) $('j-name').value = p.applier_name;
+    if (p.age >= 14 && p.age <= 65) $('j-age').value = p.age;
+    $('j-gender').value = p.gender || 'Male';
+    const allowedCats = ['General', 'EWS', 'OBC', 'SC', 'ST'];
+    $('j-category').value = allowedCats.includes(p.category) ? p.category : 'General';
+    $('j-state').value = p.state || 'Uttar Pradesh';
+    if (p.study_class) $('j-stream').value = p.study_class;
+    const qualMap = {
+      'Illiterate': 'Below Matric (8th)',
+      'Below Matric': 'Below Matric (8th)',
+      'Matric (10th)': 'Matric (10th)',
+      'Higher Secondary (12th)': 'Higher Secondary (12th)',
+      'Graduate': 'Graduate',
+      'Post Graduate': 'Post Graduate',
+      'Professional': 'Professional (B.Tech / MBBS / LLB / B.Ed)'
+    };
+    if (qualMap[p.education]) $('j-qual').value = qualMap[p.education];
+    toast('Synced candidate details from your Citizen Profile.', 'info');
+  }
+
+  function showJobsLoading() {
+    const overlay = $('loading-overlay');
+    overlay.hidden = false;
+    $('loading-title').textContent = 'Matching Eligible Government Jobs...';
+    const stages = [
+      'Checking Central Recruitment Boards (SSC, UPSC, RRB, IBPS)...',
+      'Applying category & PwBD age-relaxation rules...',
+      'Matching State PSC, Police & Teaching vacancies...',
+      'Preparing 90-day exam & OTR preparation roadmap...'
+    ];
+    let idx = 0;
+    const mark = () => {
+      $('loading-stage').textContent = stages[idx];
+      for (let i = 1; i <= 4; i++) {
+        const el = $(`lstep-${i}`);
+        el.classList.toggle('active', i === idx + 1);
+        el.classList.toggle('done', i < idx + 1);
+      }
+      if (idx < 3) idx++;
+    };
+    mark();
+    clearInterval(loadingTimer);
+    loadingTimer = setInterval(mark, 2200);
+  }
+
+  async function submitJobs(e) {
+    if (e) e.preventDefault();
+    const errBox = $('jobs-error');
+    errBox.hidden = true;
+    const profile = collectJobProfile();
+    state.activeJobProfile = profile;
+    updateChatContext();
+    showJobsLoading();
+    try {
+      const resp = await fetch('/api/find-jobs', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(profile)
+      });
+      const data = await resp.json();
+      if (!resp.ok) throw new Error(data.detail || `Server error (${resp.status})`);
+      state.activeJobReport = data;
+      state.jobFilter = 'all';
+      state.jobSearch = '';
+      $('jobs-search').value = '';
+      renderJobsReport();
+      updateChatContext();
+      toast('Government Jobs & Exam Eligibility Report ready!', 'success');
+      $('jobs-results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } catch (err) {
+      errBox.textContent = `Unable to find jobs: ${err.message}`;
+      errBox.hidden = false;
+      toast(err.message, 'error');
+    } finally {
+      hideLoading();
+      $('loading-title').textContent = 'Analyzing Citizen Eligibility...';
+    }
+  }
+
+  function toggleSaveJob(title) {
+    const idx = state.savedJobs.indexOf(title);
+    if (idx === -1) {
+      state.savedJobs.push(title);
+      toast(`Saved "${title}"`, 'success');
+    } else {
+      state.savedJobs.splice(idx, 1);
+      toast(`Removed "${title}" from saved jobs`, 'info');
+    }
+    localStorage.setItem('sahayak_saved_jobs', JSON.stringify(state.savedJobs));
+    $('saved-jobs-count').textContent = state.savedJobs.length;
+    renderJobsReport();
+  }
+
+  function jobCardHTML(j, isState) {
+    const isSaved = state.savedJobs.includes(j.title);
+    const urg = String(j.urgency || 'Regular').toLowerCase();
+    const urgClass = urg.includes('high') ? 'urgency-high' : urg.includes('med') ? 'urgency-medium' : 'urgency-regular';
+    const stepsHtml = (j.selection_process || [])
+      .map((s) => `<span class="sel-step">${esc(s)}</span>`)
+      .join('<span class="sel-arrow">→</span>');
+    return `
+      <article class="scheme-card ${isState ? '' : 'is-state'}">
+        <div class="sc-top">
+          <div>
+            <div class="sc-cat">
+              ${esc(j.sector || 'Govt Job')}
+              <span class="job-urgency-pill ${urgClass}">${esc(j.urgency || 'Regular')}</span>
+            </div>
+            <h4 class="sc-title">${esc(j.title)}</h4>
+            <div class="sc-ministry">${esc(j.organization)}</div>
+          </div>
+          <button type="button" class="save-btn ${isSaved ? 'saved' : ''}" data-save-job="${esc(j.title)}">
+            ${isSaved ? '★ Saved' : '☆ Save'}
+          </button>
+        </div>
+        <div class="sc-benefit">${esc(j.pay_level_and_salary)}</div>
+        <div class="sc-detail"><strong>Eligibility &amp; Age Limit:</strong> ${esc(j.age_limit_note)}</div>
+        <div class="sc-detail"><strong>Qualification Match:</strong> ${esc(j.qualification_match)}</div>
+        ${stepsHtml ? `<div class="selection-steps">${stepsHtml}</div>` : ''}
+        <div class="sc-meta-row">
+          <div><span class="sc-meta-label">Notification Window</span><span class="sc-meta-val">${esc(j.exam_window || 'Annual')}</span></div>
+          <div><span class="sc-meta-label">Application Fee</span><span class="sc-meta-val">${esc(j.application_fee || '₹0–₹100')}</span></div>
+          <div><span class="sc-meta-label">Board Portal</span><span class="sc-meta-val"><a href="${esc(safeUrl(j.official_portal))}" target="_blank" rel="noopener noreferrer">Official Site &#8599;</a></span></div>
+        </div>
+        ${j.preparation_tip ? `<div class="sc-detail"><strong>Prep Tip:</strong> ${esc(j.preparation_tip)}</div>` : ''}
+        <div class="sc-footer no-print">
+          <a href="${esc(safeUrl(j.official_portal))}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Apply / Check Official Site &#8599;</a>
+          <button type="button" class="btn btn-outline btn-sm" data-ask-job="${esc(j.title)}">Ask AI Prep Plan &amp; Syllabus</button>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderJobsReport() {
+    if (!state.activeJobReport) {
+      $('jobs-results').hidden = true;
+      $('nav-jobs-count').hidden = true;
+      return;
+    }
+    $('jobs-results').hidden = false;
+    const { reference_id, generated_at, candidate_name, state: stName, job_report: jr } = state.activeJobReport;
+    const cList = jr.eligible_central_jobs || [];
+    const sList = jr.eligible_state_jobs || [];
+    const aList = jr.apprenticeships_and_contracts || [];
+    const total = cList.length + sList.length + aList.length;
+
+    $('nav-jobs-count').textContent = total;
+    $('nav-jobs-count').hidden = false;
+    $('saved-jobs-count').textContent = state.savedJobs.length;
+
+    $('job-rep-ref').textContent = reference_id;
+    $('job-rep-name').textContent = candidate_name || 'Candidate';
+    $('job-rep-state').textContent = stName || jr.state_name || 'India';
+    $('job-state-heading').textContent = jr.state_name || stName || 'State';
+    $('job-rep-time').textContent = generated_at;
+
+    const sum = jr.candidate_summary || {};
+    $('job-kpi-central').textContent = cList.length;
+    $('job-kpi-state').textContent = sList.length;
+    $('job-kpi-state-sub').textContent = `${jr.state_name || stName} Boards & PSC`;
+    $('job-kpi-pay').textContent = sum.highest_pay_tier || '7th CPC';
+    $('job-kpi-relax').textContent = sum.age_relaxation_note || 'Standard limits';
+    $('job-summary-note').textContent = sum.summary_text || `Eligible tracks identified for ${candidate_name} (${sum.eligible_levels || ''}).`;
+
+    const q = state.jobSearch.toLowerCase();
+    const matchesQ = (obj) => !q || JSON.stringify(obj).toLowerCase().includes(q);
+    const f = state.jobFilter;
+    const filterFn = (list) => list.filter((j) => matchesQ(j) && (f !== 'saved' || state.savedJobs.includes(j.title)));
+
+    const cItems = f === 'state' || f === 'apprentice' ? [] : filterFn(cList);
+    const sItems = f === 'central' || f === 'apprentice' ? [] : filterFn(sList);
+    const aItems = f === 'central' || f === 'state' ? [] : filterFn(aList);
+
+    $('job-sec-central').hidden = cItems.length === 0;
+    $('job-list-central').innerHTML = cItems.map((j) => jobCardHTML(j, false)).join('');
+    $('job-sec-state').hidden = sItems.length === 0;
+    $('job-list-state').innerHTML = sItems.map((j) => jobCardHTML(j, true)).join('');
+    $('job-sec-apprentice').hidden = aItems.length === 0;
+    $('job-list-apprentice').innerHTML = aItems.map((j) => jobCardHTML(j, true)).join('');
+
+    const plan = jr.next_90_day_plan || [];
+    const updatePlanProgress = () => {
+      const done = plan.filter((_, i) => state.checkedJobPlan[`${reference_id}_${i}`]).length;
+      $('job-plan-progress-label').textContent = `${done} / ${plan.length} Done`;
+      $('job-plan-progress-bar').style.width = plan.length ? `${Math.round((done / plan.length) * 100)}%` : '0%';
+    };
+    $('job-list-plan').innerHTML = plan
+      .map((step, i) => {
+        const key = `${reference_id}_${i}`;
+        const checked = Boolean(state.checkedJobPlan[key]);
+        return `
+          <label class="action-item ${checked ? 'checked' : ''}">
+            <input type="checkbox" data-job-plan-key="${esc(key)}" ${checked ? 'checked' : ''} />
+            <div>
+              <strong>[${esc(step.phase || `Step ${i + 1}`)}] ${esc(step.title || '')}</strong>
+              <p>${esc(step.description || '')}</p>
+            </div>
+          </label>`;
+      })
+      .join('');
+    updatePlanProgress();
+
+    $('job-list-mistakes').innerHTML = (jr.common_mistakes || [])
+      .map(
+        (m) => `
+      <div class="mistake-card">
+        <strong>${esc(m.title || '')}</strong>
+        <p>${esc(m.description || '')}</p>
+        ${m.tip ? `<span class="mistake-tip">Safe Tip: ${esc(m.tip)}</span>` : ''}
+      </div>`
+      )
+      .join('');
+
+    $('job-list-portals').innerHTML = (jr.official_job_portals || [])
+      .map(
+        (p) => `
+      <a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener noreferrer" class="portal-link-card">
+        <strong>${esc(p.name || '')}</strong>
+        <span>${esc(p.description || '')}</span>
+        <span class="ext-url">${esc(p.type || 'Official Portal')} &#8599;</span>
+      </a>`
+      )
+      .join('');
+
+    $('job-closing').textContent = jr.closing_message || 'Stay consistent and apply only via official government portals!';
+
+    document.querySelectorAll('.job-filter-btn').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.jfilter === state.jobFilter);
+    });
+  }
+
+  async function exportJobsMarkdown() {
+    if (!state.activeJobReport) return;
+    try {
+      const resp = await fetch('/api/export-jobs-markdown', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          profile: state.activeJobProfile || collectJobProfile(),
+          job_report: state.activeJobReport.job_report,
+          reference_id: state.activeJobReport.reference_id,
+          generated_at: state.activeJobReport.generated_at
+        })
+      });
+      const text = await resp.text();
+      const blob = new Blob([text], { type: 'text/markdown;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `Sahayak_Govt_Jobs_${state.activeJobReport.reference_id}.md`;
+      a.click();
+      URL.revokeObjectURL(url);
+      toast('Government Jobs report exported as Markdown.', 'success');
+    } catch (err) {
+      toast('Export failed: ' + err.message, 'error');
+    }
+  }
+
   function bindEvents() {
     $('brand-home').addEventListener('click', () => navigateTo('home'));
     $('mobile-menu-btn').addEventListener('click', () => {
@@ -1037,6 +1409,29 @@
       if (demo) {
         $('preset-select').value = demo.dataset.loadPreset;
         loadPreset(demo.dataset.loadPreset, true);
+      }
+
+      const jobDemo = e.target.closest('[data-load-job-preset]');
+      if (jobDemo) loadJobPreset(jobDemo.dataset.loadJobPreset, true);
+
+      const jobSectorHome = e.target.closest('[data-job-sector-home]');
+      if (jobSectorHome) {
+        const title = jobSectorHome.dataset.jobSectorHome;
+        const current = new Set(getSelectedJobSectors());
+        current.add(title);
+        setSelectedJobSectors(Array.from(current));
+        navigateTo('jobs');
+        toast(`Selected sector: ${title}`, 'info');
+      }
+
+      const saveJobBtn = e.target.closest('[data-save-job]');
+      if (saveJobBtn) toggleSaveJob(saveJobBtn.dataset.saveJob);
+
+      const askJobBtn = e.target.closest('[data-ask-job]');
+      if (askJobBtn) {
+        const title = askJobBtn.dataset.askJob;
+        navigateTo('assistant');
+        sendChat(`Give me the exam pattern, syllabus highlights, key documents, OTR registration steps, and a 60-day preparation strategy for "${title}".`);
       }
 
       const cat = e.target.closest('[data-cat-id]');
@@ -1216,6 +1611,40 @@
     $('btn-export-md').addEventListener('click', exportMarkdown);
     $('btn-print-report').addEventListener('click', () => window.print());
 
+    $('jobs-form').addEventListener('submit', submitJobs);
+    $('btn-sync-from-profile').addEventListener('click', syncJobFormFromCitizenProfile);
+    $('btn-clear-job-sectors').addEventListener('click', () => setSelectedJobSectors([]));
+    $('job-sectors-grid').addEventListener('change', (e) => {
+      if (e.target.matches('input[type="checkbox"]')) {
+        e.target.closest('.need-tile').classList.toggle('selected', e.target.checked);
+      }
+    });
+    document.querySelectorAll('.job-filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.jobFilter = btn.dataset.jfilter;
+        renderJobsReport();
+      });
+    });
+    $('jobs-search').addEventListener('input', (e) => {
+      state.jobSearch = e.target.value;
+      renderJobsReport();
+    });
+    $('job-list-plan').addEventListener('change', (e) => {
+      if (e.target.matches('input[data-job-plan-key]')) {
+        const key = e.target.dataset.jobPlanKey;
+        state.checkedJobPlan[key] = e.target.checked;
+        localStorage.setItem('sahayak_checked_job_plan', JSON.stringify(state.checkedJobPlan));
+        e.target.closest('.action-item').classList.toggle('checked', e.target.checked);
+        const plan = state.activeJobReport?.job_report?.next_90_day_plan || [];
+        const refId = state.activeJobReport?.reference_id || '';
+        const done = plan.filter((_, i) => state.checkedJobPlan[`${refId}_${i}`]).length;
+        $('job-plan-progress-label').textContent = `${done} / ${plan.length} Done`;
+        $('job-plan-progress-bar').style.width = plan.length ? `${Math.round((done / plan.length) * 100)}%` : '0%';
+      }
+    });
+    $('btn-export-jobs-md').addEventListener('click', exportJobsMarkdown);
+    $('btn-print-jobs').addEventListener('click', () => window.print());
+
     $('chat-form').addEventListener('submit', (e) => {
       e.preventDefault();
       sendChat($('chat-input').value);
@@ -1233,6 +1662,157 @@
     });
   }
 
+  function renderSiteBotWelcome() {
+    const wrap = $('sbot-messages');
+    wrap.innerHTML = '';
+    appendSiteBotMsg(
+      'bot',
+      'Namaste! I am **Sahayak Guide**. Tell me what you are looking for on this website (e.g. *"Where are Govt Jobs?"*, *"Where do I make my e-Card?"*, *"Where is my checklist?"*) or ask any job/scheme question in English or Hindi.',
+      [
+        { label: 'Govt Jobs Finder →', type: 'view', target: 'jobs' },
+        { label: 'Profile & e-Card →', type: 'view', target: 'profile' },
+        { label: 'Scheme Finder →', type: 'view', target: 'eligibility' }
+      ]
+    );
+  }
+
+  function appendSiteBotMsg(role, text, actions = [], isHtml = false) {
+    const wrap = $('sbot-messages');
+    const msg = document.createElement('div');
+    msg.className = `sbot-msg ${role}`;
+    const bubble = document.createElement('div');
+    bubble.className = 'sbot-bubble';
+    bubble.innerHTML = isHtml ? text : formatSimpleMarkdown(text);
+    msg.appendChild(bubble);
+
+    if (Array.isArray(actions) && actions.length > 0) {
+      const actRow = document.createElement('div');
+      actRow.className = 'sbot-actions';
+      actions.forEach((act) => {
+        if (act.type === 'url') {
+          const a = document.createElement('a');
+          a.className = 'sbot-action-btn is-url';
+          a.href = safeUrl(act.target);
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.textContent = act.label;
+          actRow.appendChild(a);
+        } else {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'sbot-action-btn';
+          btn.textContent = act.label;
+          btn.addEventListener('click', () => executeSiteBotAction(act));
+          actRow.appendChild(btn);
+        }
+      });
+      msg.appendChild(actRow);
+    }
+
+    wrap.appendChild(msg);
+    wrap.scrollTop = wrap.scrollHeight;
+    return msg;
+  }
+
+  function executeSiteBotAction(act) {
+    if (!act) return;
+    if (act.type === 'view') {
+      navigateTo(act.target);
+      if (window.innerWidth <= 520) setSiteBotOpen(false);
+    } else if (act.type === 'job_preset') {
+      loadJobPreset(act.target, true);
+      if (window.innerWidth <= 520) setSiteBotOpen(false);
+    } else if (act.type === 'scheme_preset') {
+      $('preset-select').value = act.target;
+      loadPreset(act.target, true);
+      if (window.innerWidth <= 520) setSiteBotOpen(false);
+    } else if (act.type === 'lang') {
+      applyLanguage(act.target);
+      toast(act.target === 'hi' ? 'भाषा हिन्दी में बदली गई' : 'Language switched to English', 'success');
+    } else if (act.type === 'contrast') {
+      const on = document.body.classList.toggle('high-contrast');
+      $('btn-contrast').setAttribute('aria-pressed', String(on));
+    }
+  }
+
+  function setSiteBotOpen(open) {
+    const panel = $('site-bot-panel');
+    const launcher = $('sbot-launcher');
+    panel.hidden = !open;
+    launcher.setAttribute('aria-expanded', String(open));
+    if (open) {
+      setTimeout(() => $('sbot-input').focus(), 60);
+      const wrap = $('sbot-messages');
+      wrap.scrollTop = wrap.scrollHeight;
+    }
+  }
+
+  async function sendSiteBotMessage(rawMsg) {
+    const message = String(rawMsg || '').trim();
+    if (!message) return;
+    $('sbot-input').value = '';
+    appendSiteBotMsg('user', esc(message), [], true);
+    state.siteBotHistory.push({ role: 'user', content: message });
+
+    const pending = appendSiteBotMsg(
+      'bot',
+      '<div class="sbot-typing" aria-label="Thinking"><span></span><span></span><span></span></div>',
+      [],
+      true
+    );
+    $('sbot-send').disabled = true;
+
+    try {
+      const resp = await fetch('/api/site-chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          message,
+          current_view: state.currentView,
+          has_scheme_report: Boolean(state.activeReport),
+          has_job_report: Boolean(state.activeJobReport),
+          history: state.siteBotHistory.slice(-6),
+          language: state.language
+        })
+      });
+      const data = await resp.json();
+      if (!resp.ok) throw new Error(data.detail || `Error (${resp.status})`);
+      pending.remove();
+      appendSiteBotMsg('bot', data.reply, data.actions || []);
+      state.siteBotHistory.push({ role: 'assistant', content: data.reply });
+    } catch (err) {
+      pending.querySelector('.sbot-bubble').innerHTML = `<span style="color:#b42318;">${esc(err.message)}</span>`;
+    } finally {
+      $('sbot-send').disabled = false;
+      $('sbot-messages').scrollTop = $('sbot-messages').scrollHeight;
+    }
+  }
+
+  function initSiteBot() {
+    renderSiteBotWelcome();
+    $('sbot-launcher').addEventListener('click', () => {
+      const isHidden = $('site-bot-panel').hidden;
+      setSiteBotOpen(isHidden);
+    });
+    $('sbot-close').addEventListener('click', () => setSiteBotOpen(false));
+    $('sbot-clear').addEventListener('click', () => {
+      state.siteBotHistory = [];
+      renderSiteBotWelcome();
+    });
+    $('sbot-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      sendSiteBotMessage($('sbot-input').value);
+    });
+    document.querySelectorAll('.sbot-chip').forEach((chip) => {
+      chip.addEventListener('click', () => sendSiteBotMessage(chip.dataset.sbotQ));
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !$('site-bot-panel').hidden) {
+        setSiteBotOpen(false);
+      }
+    });
+  }
+
   async function init() {
     $('footer-date').textContent = new Date().toLocaleDateString('en-IN', {
       day: '2-digit',
@@ -1242,6 +1822,7 @@
     setWizardStep(0);
     updateDigitalCard();
     bindEvents();
+    initSiteBot();
 
     try {
       const resp = await fetch('/api/config');

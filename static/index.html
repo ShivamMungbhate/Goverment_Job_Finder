@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SAHAYAK | Citizen Welfare &amp; Government Scheme Advisory Portal</title>
+  <title>SAHAYAK | Government Jobs &amp; Citizen Welfare Advisory Portal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -84,7 +84,7 @@
             <h1 class="brand-title">SAHAYAK <span class="brand-hi">सहायक</span></h1>
             <span class="portal-badge">CITIZEN ADVISORY</span>
           </div>
-          <p class="brand-subtitle" data-i18n="brand_subtitle">Integrated Central &amp; State Government Scheme Discovery Portal</p>
+          <p class="brand-subtitle" data-i18n="brand_subtitle">Integrated Government Jobs, Recruitment &amp; Citizen Welfare Portal</p>
         </div>
       </div>
 
@@ -123,12 +123,13 @@
 
       <ul class="nav-list" id="nav-list">
         <li><button type="button" class="nav-item active" data-view="home" data-i18n="nav_home">Home</button></li>
-        <li><button type="button" class="nav-item" data-view="profile" data-i18n="nav_profile">Applicant Profile &amp; e-Card</button></li>
-        <li><button type="button" class="nav-item" data-view="eligibility" data-i18n="nav_eligibility">Eligibility Finder</button></li>
-        <li><button type="button" class="nav-item" data-view="report" data-i18n="nav_report">My Scheme Report <span class="nav-count" id="nav-report-count" hidden>0</span></button></li>
-        <li><button type="button" class="nav-item" data-view="documents" data-i18n="nav_documents">Document Checklist</button></li>
+        <li><button type="button" class="nav-item" data-view="jobs" data-i18n="nav_jobs">Govt Jobs Finder <span class="nav-count" id="nav-jobs-count" hidden>0</span></button></li>
+        <li><button type="button" class="nav-item" data-view="profile" data-i18n="nav_profile">Profile &amp; e-Card</button></li>
+        <li><button type="button" class="nav-item" data-view="eligibility" data-i18n="nav_eligibility">Scheme Finder</button></li>
+        <li><button type="button" class="nav-item" data-view="report" data-i18n="nav_report">Scheme Report <span class="nav-count" id="nav-report-count" hidden>0</span></button></li>
+        <li><button type="button" class="nav-item" data-view="documents" data-i18n="nav_documents">Documents</button></li>
         <li><button type="button" class="nav-item" data-view="assistant" data-i18n="nav_assistant">Ask Sahayak (AI)</button></li>
-        <li><button type="button" class="nav-item" data-view="helpdesk" data-i18n="nav_helpdesk">Helpdesk &amp; FAQs</button></li>
+        <li><button type="button" class="nav-item" data-view="helpdesk" data-i18n="nav_helpdesk">Helpdesk</button></li>
       </ul>
 
       <div class="nav-preset">
@@ -172,27 +173,27 @@
         </div>
         <div class="container hero-inner">
           <div class="hero-content">
-            <div class="hero-eyebrow" data-i18n="hero_eyebrow">UNIFIED WELFARE DISCOVERY &bull; आपका हक, आपके द्वार</div>
-            <h2 id="hero-heading" class="hero-title" data-i18n="hero_title">Find Central &amp; State Government Schemes Tailored to Your Family</h2>
+            <div class="hero-eyebrow" data-i18n="hero_eyebrow">GOVT JOBS &amp; WELFARE PORTAL &bull; रोजगार और कल्याण एक स्थान पर</div>
+            <h2 id="hero-heading" class="hero-title" data-i18n="hero_title">Find Eligible Government Jobs &amp; Welfare Schemes Tailored to You</h2>
             <p class="hero-desc" data-i18n="hero_desc">
-              Enter your household profile once and receive a verified-style advisory report covering direct cash transfers, subsidies, pensions, scholarships, healthcare coverage, required documents, official portals, and weekly action steps.
+              Match your age, category relaxation, qualification, and state against Central &amp; State government exams (SSC, UPSC, Railways, Banking, Defence, State PSC, Police, India Post) plus welfare schemes, subsidies, and official portals.
             </p>
             <div class="hero-actions">
-              <button type="button" class="btn btn-saffron btn-lg" data-goto="eligibility" data-i18n="cta_start">
-                Start Eligibility Check &rarr;
+              <button type="button" class="btn btn-saffron btn-lg" data-goto="jobs" data-i18n="cta_jobs">
+                Find Govt Jobs &amp; Exams &rarr;
               </button>
-              <button type="button" class="btn btn-outline-white btn-lg" data-goto="profile" data-i18n="cta_card">
-                Generate e-Sahayak Card
+              <button type="button" class="btn btn-outline-white btn-lg" data-goto="eligibility" data-i18n="cta_start">
+                Find Welfare Schemes
               </button>
-              <button type="button" class="btn btn-ghost-white btn-lg" data-goto="assistant" data-i18n="cta_ask">
-                Ask Sahayak AI
+              <button type="button" class="btn btn-ghost-white btn-lg" data-goto="profile" data-i18n="cta_card">
+                e-Sahayak Card
               </button>
             </div>
             <div class="hero-quick-demos">
-              <span class="demo-label" data-i18n="try_demo">Try instant demo profile:</span>
-              <button type="button" class="demo-pill" data-load-preset="ramesh_farmer">Ramesh Kumar (Farmer, UP)</button>
-              <button type="button" class="demo-pill" data-load-preset="sunita_widow">Sunita Devi (Widow, MH)</button>
-              <button type="button" class="demo-pill" data-load-preset="aarav_student">Aarav Ansari (Student, Bihar)</button>
+              <span class="demo-label" data-i18n="try_demo">Quick job demo:</span>
+              <button type="button" class="demo-pill" data-load-job-preset="grad_ssc">Graduate (SSC / Bank / PCS)</button>
+              <button type="button" class="demo-pill" data-load-job-preset="twelfth_defence">12th Pass (Defence / RRB)</button>
+              <button type="button" class="demo-pill" data-load-job-preset="tenth_gds">10th Pass (GDS / Police)</button>
             </div>
           </div>
 
@@ -236,16 +237,16 @@
       <div class="stats-strip">
         <div class="container stats-grid">
           <div class="stat-item">
-            <div class="stat-num">36</div>
-            <div class="stat-label" data-i18n="stat_states">States &amp; Union Territories Covered</div>
+            <div class="stat-num">10+ Sectors</div>
+            <div class="stat-label" data-i18n="stat_jobs">SSC, UPSC, Railways, Bank &amp; Defence</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num">Central + State</div>
-            <div class="stat-label" data-i18n="stat_schemes">Unified Welfare &amp; Subsidy Matching</div>
+            <div class="stat-num">36 States/UTs</div>
+            <div class="stat-label" data-i18n="stat_states">Central + State Recruitment &amp; Schemes</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num">e-Sahayak</div>
-            <div class="stat-label" data-i18n="stat_card">Downloadable Digital Benefits Card</div>
+            <div class="stat-num">Auto Relaxation</div>
+            <div class="stat-label" data-i18n="stat_relax">OBC, SC/ST, EWS &amp; PwBD Age Rules</div>
           </div>
           <div class="stat-item">
             <div class="stat-num">24 &times; 7</div>
@@ -257,12 +258,25 @@
       <div class="container section-block">
         <div class="section-heading-row">
           <div>
-            <h2 class="section-heading" data-i18n="cat_heading">Browse by Citizen Category</h2>
-            <p class="section-subheading" data-i18n="cat_sub">Select a welfare category to pre-fill the Eligibility Finder with relevant needs.</p>
+            <h2 class="section-heading" data-i18n="job_sec_heading">Browse Government Job Sectors</h2>
+            <p class="section-subheading" data-i18n="job_sec_sub">Click any recruitment sector to match exams &amp; vacancies with your age, category, and qualification.</p>
           </div>
-          <button type="button" class="btn btn-outline" data-goto="eligibility" data-i18n="view_full_form">Open Full Eligibility Form</button>
+          <button type="button" class="btn btn-saffron" data-goto="jobs" data-i18n="open_jobs_finder">Open Govt Jobs Finder &rarr;</button>
+        </div>
+        <div class="job-sectors-home-grid" id="home-job-sectors-grid"></div>
+      </div>
+
+      <div class="section-alt">
+      <div class="container section-block">
+        <div class="section-heading-row">
+          <div>
+            <h2 class="section-heading" data-i18n="cat_heading">Browse Welfare Schemes by Category</h2>
+            <p class="section-subheading" data-i18n="cat_sub">Select a welfare category to pre-fill the Scheme Eligibility Finder with relevant needs.</p>
+          </div>
+          <button type="button" class="btn btn-outline" data-goto="eligibility" data-i18n="view_full_form">Open Full Scheme Form</button>
         </div>
         <div class="category-grid" id="category-grid"></div>
+      </div>
       </div>
 
       <div class="section-alt">
@@ -315,6 +329,234 @@
             <span>Find nearest Common Service Centre</span>
             <span class="ext-url">locator.csccloud.in &#8599;</span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-jobs" aria-labelledby="jobs-heading">
+      <div class="page-banner no-print">
+        <div class="container">
+          <div class="breadcrumb"><button type="button" class="crumb-link" data-goto="home">Home</button> &nbsp;/&nbsp; <span>Government Jobs &amp; Recruitment Finder</span></div>
+          <h2 id="jobs-heading" data-i18n="jobs_heading">Government Jobs &amp; Recruitment Eligibility Finder</h2>
+          <p data-i18n="jobs_sub">Find Central &amp; State government exams, posts, and apprenticeships you are age- and qualification-eligible for—with real reservation age relaxation and official board links.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="jobs-demo-bar no-print">
+          <span class="jobs-demo-label">Quick Job-Seeker Demos:</span>
+          <button type="button" class="chip-btn" data-load-job-preset="grad_ssc">Graduate (SSC / Bank / PCS)</button>
+          <button type="button" class="chip-btn" data-load-job-preset="twelfth_defence">12th Pass (Defence / RRB / CHSL)</button>
+          <button type="button" class="chip-btn" data-load-job-preset="tenth_gds">10th Pass (India Post GDS / Police)</button>
+          <button type="button" class="btn btn-sm btn-outline" id="btn-sync-from-profile">Sync from Citizen Profile</button>
+        </div>
+
+        <form id="jobs-form" class="panel-card no-print">
+          <div class="panel-header">
+            <h3>Candidate Eligibility Profile</h3>
+            <span class="badge badge-info">Age Relaxation Auto-Applied</span>
+          </div>
+          <div class="panel-body">
+            <div class="grid-3">
+              <div class="form-group">
+                <label for="j-name">Candidate Name</label>
+                <input type="text" id="j-name" class="form-control" placeholder="e.g. Priya Verma" />
+              </div>
+              <div class="form-group">
+                <label for="j-age">Age (Years)</label>
+                <input type="number" id="j-age" class="form-control" min="14" max="65" value="22" />
+              </div>
+              <div class="form-group">
+                <label for="j-gender">Gender</label>
+                <select id="j-gender" class="form-control">
+                  <option>Male</option>
+                  <option>Female</option>
+                  <option>Transgender</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="j-category">Reservation Category</label>
+                <select id="j-category" class="form-control">
+                  <option>General</option>
+                  <option>EWS</option>
+                  <option>OBC</option>
+                  <option>SC</option>
+                  <option>ST</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="j-disability">PwBD / Disability Status</label>
+                <select id="j-disability" class="form-control">
+                  <option>None</option>
+                  <option>Physical (OH)</option>
+                  <option>Visual (VH)</option>
+                  <option>Hearing (HH)</option>
+                  <option>Multiple / ID</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="j-state">Domicile State / UT</label>
+                <select id="j-state" class="form-control"></select>
+              </div>
+              <div class="form-group">
+                <label for="j-qual">Highest Qualification</label>
+                <select id="j-qual" class="form-control">
+                  <option>Below Matric (8th)</option>
+                  <option>Matric (10th)</option>
+                  <option>ITI / Trade Certificate</option>
+                  <option>Higher Secondary (12th)</option>
+                  <option>Diploma (3-Year)</option>
+                  <option selected>Graduate</option>
+                  <option>Post Graduate</option>
+                  <option>Professional (B.Tech / MBBS / LLB / B.Ed)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="j-stream">Degree / Stream / Trade</label>
+                <input type="text" id="j-stream" class="form-control" placeholder="e.g. B.Tech CS, B.Sc, PCM, Commerce, ITI" />
+              </div>
+              <div class="form-group">
+                <label for="j-scope">Preferred Government Scope</label>
+                <select id="j-scope" class="form-control">
+                  <option>Both Central &amp; State</option>
+                  <option>Central Govt</option>
+                  <option>State Govt</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="needs-header mt-16">
+              <h4>Preferred Recruitment Sectors (Optional — select any)</h4>
+              <button type="button" class="text-link" id="btn-clear-job-sectors">Clear Sectors</button>
+            </div>
+            <div class="needs-grid" id="job-sectors-grid"></div>
+
+            <div class="form-group mt-16">
+              <label for="j-extra">Skills, Certifications or Physical Notes (Optional)</label>
+              <input type="text" id="j-extra" class="form-control" placeholder="e.g. Typing 35 WPM, NCC C certificate, GATE score, CTET qualified, 2 yrs experience" />
+            </div>
+          </div>
+          <div class="wizard-footer">
+            <span class="footer-inline-note">Matches official Central &amp; State recruitment tracks. Always verify live dates on official boards.</span>
+            <button type="submit" class="btn btn-saffron btn-lg" id="btn-submit-jobs">
+              Find Eligible Government Jobs &amp; Exams
+            </button>
+          </div>
+        </form>
+
+        <div id="jobs-error" class="alert alert-danger" hidden></div>
+
+        <div id="jobs-results" hidden class="mt-24">
+          <div class="report-meta-bar">
+            <div>
+              <div class="report-ref">RECRUITMENT REPORT ID: <strong id="job-rep-ref">—</strong></div>
+              <div class="report-submeta">
+                Candidate: <strong id="job-rep-name">—</strong> &nbsp;&bull;&nbsp;
+                State: <strong id="job-rep-state">—</strong> &nbsp;&bull;&nbsp;
+                Generated: <span id="job-rep-time">—</span>
+              </div>
+            </div>
+            <div class="report-actions no-print">
+              <button type="button" class="btn btn-outline btn-sm" id="btn-export-jobs-md">Download .md</button>
+              <button type="button" class="btn btn-primary btn-sm" id="btn-print-jobs">Print Job Plan</button>
+            </div>
+          </div>
+
+          <div class="benefit-kpi-grid">
+            <div class="kpi-card kpi-blue">
+              <div class="kpi-lbl">CENTRAL EXAMS / POSTS</div>
+              <div class="kpi-val" id="job-kpi-central">0</div>
+              <div class="kpi-sub">Eligible right now</div>
+            </div>
+            <div class="kpi-card kpi-green">
+              <div class="kpi-lbl">STATE GOVT POSTS</div>
+              <div class="kpi-val" id="job-kpi-state">0</div>
+              <div class="kpi-sub" id="job-kpi-state-sub">State PSC &amp; Boards</div>
+            </div>
+            <div class="kpi-card kpi-saffron">
+              <div class="kpi-lbl">HIGHEST PAY TIER</div>
+              <div class="kpi-val kpi-val-sm" id="job-kpi-pay">—</div>
+              <div class="kpi-sub">7th CPC scale</div>
+            </div>
+            <div class="kpi-card kpi-navy">
+              <div class="kpi-lbl">AGE RELAXATION</div>
+              <div class="kpi-val kpi-val-sm" id="job-kpi-relax">—</div>
+              <div class="kpi-sub">Category rule applied</div>
+            </div>
+          </div>
+
+          <div class="benefit-summary-note" id="job-summary-note"></div>
+
+          <div class="report-toolbar no-print">
+            <div class="filter-tabs" role="tablist">
+              <button type="button" class="job-filter-btn active" data-jfilter="all">All Matches</button>
+              <button type="button" class="job-filter-btn" data-jfilter="central">Central Jobs</button>
+              <button type="button" class="job-filter-btn" data-jfilter="state">State Jobs</button>
+              <button type="button" class="job-filter-btn" data-jfilter="apprentice">Apprentice / GDS</button>
+              <button type="button" class="job-filter-btn" data-jfilter="saved">Saved (<span id="saved-jobs-count">0</span>)</button>
+            </div>
+            <input type="search" id="jobs-search" class="form-control search-sm" placeholder="Filter by exam, board, sector..." />
+          </div>
+
+          <div id="job-sec-central" class="report-section">
+            <h3 class="rep-sec-title">Central Government Exams &amp; Posts <span class="sec-pill sec-pill-blue">Central Recruitment</span></h3>
+            <div class="scheme-list" id="job-list-central"></div>
+          </div>
+
+          <div id="job-sec-state" class="report-section">
+            <h3 class="rep-sec-title">State Government Jobs — <span id="job-state-heading">State</span> <span class="sec-pill sec-pill-green">State Boards</span></h3>
+            <div class="scheme-list" id="job-list-state"></div>
+          </div>
+
+          <div id="job-sec-apprentice" class="report-section">
+            <h3 class="rep-sec-title">Apprenticeships, India Post GDS &amp; Immediate Entry <span class="sec-pill sec-pill-amber">Quick Entry</span></h3>
+            <div class="scheme-list" id="job-list-apprentice"></div>
+          </div>
+
+          <div class="report-section two-col-report">
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>90-Day Action &amp; Exam Preparation Roadmap</h3>
+                <span class="badge badge-success" id="job-plan-progress-label">0 / 0 Done</span>
+              </div>
+              <div class="panel-body">
+                <div class="progress-track"><div class="progress-fill" id="job-plan-progress-bar"></div></div>
+                <div id="job-list-plan" class="action-checklist"></div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>Fake Job Scam Alerts &amp; Pitfalls</h3>
+                <span class="badge badge-danger">STAY SAFE</span>
+              </div>
+              <div class="panel-body">
+                <div id="job-list-mistakes" class="mistakes-list"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="report-section">
+            <h3 class="rep-sec-title">Official Recruitment Boards &amp; Job Portals</h3>
+            <div class="quick-links-grid" id="job-list-portals"></div>
+          </div>
+
+          <div class="closing-banner">
+            <p class="closing-quote" id="job-closing">Stay consistent, prepare smart, and verify notifications only on official boards!</p>
+            <p class="closing-disclaimer">
+              Note: Exam patterns, vacancy counts, and notification dates are set by official recruitment commissions. Always confirm active advertisements and apply strictly on verified <strong>.gov.in / .nic.in / board</strong> portals. Report fake recruitment SMS or money demands at <strong>1930</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="panel-card mt-24" id="official-job-portals-static">
+          <div class="panel-header">
+            <h3>Always-Active Official Recruitment Portals</h3>
+            <span class="badge badge-info">Direct Govt Links</span>
+          </div>
+          <div class="panel-body">
+            <div class="quick-links-grid" id="static-job-portals-grid"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -1067,11 +1309,11 @@
             <div class="panel-card">
               <div class="panel-header"><h3>Suggested Questions</h3></div>
               <div class="panel-body suggested-list">
-                <button type="button" class="suggest-btn" data-q="Which schemes from my profile give the highest immediate cash benefit?">Highest immediate benefit schemes?</button>
-                <button type="button" class="suggest-btn" data-q="Explain my top eligible schemes in simple Hindi (हिन्दी में समझाएं)।">Explain schemes in simple Hindi</button>
-                <button type="button" class="suggest-btn" data-q="What documents should I carry to a CSC center and what is the official fee?">CSC documents &amp; official fees</button>
-                <button type="button" class="suggest-btn" data-q="How do I check if my bank account is Aadhaar-seeded for DBT transfers?">Check Aadhaar DBT bank seeding</button>
-                <button type="button" class="suggest-btn" data-q="What common scams should citizens watch out for when applying for welfare schemes?">How to avoid scheme scams</button>
+                <button type="button" class="suggest-btn" data-q="Which central government jobs match my age and qualification, and what are their salaries?">Best govt jobs for my profile?</button>
+                <button type="button" class="suggest-btn" data-q="How do I complete One Time Registration (OTR) on ssc.gov.in and ncs.gov.in?">How to do SSC &amp; NCS OTR?</button>
+                <button type="button" class="suggest-btn" data-q="Which welfare schemes from my profile give the highest immediate cash benefit?">Highest immediate benefit schemes?</button>
+                <button type="button" class="suggest-btn" data-q="Explain my top eligible jobs or schemes in simple Hindi (हिन्दी में समझाएं)।">Explain results in simple Hindi</button>
+                <button type="button" class="suggest-btn" data-q="How can I spot fake government job SMS, WhatsApp offers, or middlemen scams?">How to avoid fake job scams</button>
               </div>
             </div>
 
@@ -1139,10 +1381,11 @@
       <div>
         <h4>Citizen Services</h4>
         <ul>
+          <li><button type="button" class="footer-link" data-goto="jobs">Government Jobs Finder</button></li>
           <li><button type="button" class="footer-link" data-goto="profile">e-Sahayak Benefits Card</button></li>
           <li><button type="button" class="footer-link" data-goto="eligibility">Scheme Eligibility Finder</button></li>
           <li><button type="button" class="footer-link" data-goto="documents">Document Readiness Checklist</button></li>
-          <li><button type="button" class="footer-link" data-goto="assistant">24&times;7 AI Welfare Assistant</button></li>
+          <li><button type="button" class="footer-link" data-goto="assistant">24&times;7 AI Career &amp; Welfare Desk</button></li>
         </ul>
       </div>
       <div>
@@ -1187,6 +1430,53 @@
   </div>
 
   <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <div class="site-bot-wrap no-print" id="site-bot-wrap">
+    <div class="site-bot-panel" id="site-bot-panel" role="dialog" aria-label="Sahayak Site Navigator Chatbot" hidden>
+      <div class="sbot-header">
+        <div class="sbot-header-left">
+          <div class="sbot-avatar" aria-hidden="true">S</div>
+          <div>
+            <div class="sbot-title">Sahayak Guide <span class="sbot-live">ONLINE</span></div>
+            <div class="sbot-sub">Find anything on this portal</div>
+          </div>
+        </div>
+        <div class="sbot-header-actions">
+          <button type="button" class="sbot-icon-btn" id="sbot-clear" title="Clear chat" aria-label="Clear chat">&#8635;</button>
+          <button type="button" class="sbot-icon-btn" id="sbot-close" title="Minimize" aria-label="Close chat">&times;</button>
+        </div>
+      </div>
+
+      <div class="sbot-quick-chips" aria-label="Quick help shortcuts">
+        <button type="button" class="sbot-chip" data-sbot-q="Where can I find government jobs matching my qualification?">Where are Govt Jobs?</button>
+        <button type="button" class="sbot-chip" data-sbot-q="Where can I create and download my e-Sahayak Digital Card?">Where is e-Card?</button>
+        <button type="button" class="sbot-chip" data-sbot-q="Where do I check welfare schemes for my family?">Where are Schemes?</button>
+        <button type="button" class="sbot-chip" data-sbot-q="Where is my document checklist and helpline numbers?">Docs &amp; Helplines</button>
+        <button type="button" class="sbot-chip" data-sbot-q="Where can I switch the website to Hindi?">Switch to हिन्दी</button>
+      </div>
+
+      <div class="sbot-messages" id="sbot-messages" aria-live="polite"></div>
+
+      <form id="sbot-form" class="sbot-input-row">
+        <label for="sbot-input" class="sr-only">Ask where to find something on the website</label>
+        <input type="text" id="sbot-input" class="sbot-input" placeholder="Ask 'Where is...' or any job/scheme question..." autocomplete="off" />
+        <button type="submit" class="sbot-send" id="sbot-send" aria-label="Send message">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <button type="button" class="site-bot-launcher" id="sbot-launcher" aria-expanded="false" aria-controls="site-bot-panel">
+      <span class="sbot-launcher-dot" aria-hidden="true"></span>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        <circle cx="9" cy="10" r="1" fill="currentColor"/><circle cx="12" cy="10" r="1" fill="currentColor"/><circle cx="15" cy="10" r="1" fill="currentColor"/>
+      </svg>
+      <span class="sbot-launcher-text">Need Help? Ask Sahayak</span>
+    </button>
+  </div>
 
   <script src="/static/app.js"></script>
 </body>
