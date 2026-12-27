@@ -222,10 +222,13 @@
     state.currentView = viewId;
     document.querySelectorAll('.view').forEach((v) => v.classList.remove('active'));
     document.querySelectorAll('.nav-item').forEach((b) => b.classList.remove('active'));
+    document.querySelectorAll('.mbn-item').forEach((b) => b.classList.remove('active'));
     const target = $(`view-${viewId}`);
     if (target) target.classList.add('active');
     const navBtn = document.querySelector(`.nav-item[data-view="${viewId}"]`);
     if (navBtn) navBtn.classList.add('active');
+    const mbnBtn = document.querySelector(`.mbn-item[data-view="${viewId}"]`);
+    if (mbnBtn) mbnBtn.classList.add('active');
     $('nav-list').classList.remove('open');
     $('mobile-menu-btn').setAttribute('aria-expanded', 'false');
     window.scrollTo({ top: 0, behavior: 'smooth' });
