@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en" data-font-scale="1">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAHAYAK | Citizen Welfare &amp; Government Scheme Advisory Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skip">Skip to Main Content</a>
+
+  <div class="utility-bar no-print" role="region" aria-label="Portal utility bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="gov-flag-mini" aria-hidden="true">
+          <span class="flag-saffron"></span>
+          <span class="flag-white"></span>
+          <span class="flag-green"></span>
+        </span>
+        <span class="utility-text" data-i18n="utility_title">Citizen Welfare Portal &nbsp;|&nbsp; भारत नागरिक कल्याण पोर्टल</span>
+      </div>
+      <div class="utility-right">
+        <a href="#main-content" class="utility-link" data-i18n="skip">Skip to Main Content</a>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <div class="font-controls" role="group" aria-label="Text size controls">
+          <button type="button" class="util-btn" id="btn-font-dec" title="Decrease font size" aria-label="Decrease font size">A-</button>
+          <button type="button" class="util-btn" id="btn-font-reset" title="Default font size" aria-label="Reset font size">A</button>
+          <button type="button" class="util-btn" id="btn-font-inc" title="Increase font size" aria-label="Increase font size">A+</button>
+        </div>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <button type="button" class="util-btn contrast-toggle" id="btn-contrast" title="Toggle high contrast" aria-pressed="false">
+          <span class="contrast-swatch" aria-hidden="true"></span>
+          <span data-i18n="contrast">Contrast</span>
+        </button>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="util-btn lang-btn active" data-lang="en">English</button>
+          <button type="button" class="util-btn lang-btn" data-lang="hi">हिन्दी</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tricolor-bar no-print" aria-hidden="true">
+    <div class="tri-saffron"></div>
+    <div class="tri-white"></div>
+    <div class="tri-green"></div>
+  </div>
+
+  <header class="portal-header no-print">
+    <div class="container header-inner">
+      <div class="brand-group" id="brand-home" role="button" tabindex="0" aria-label="Go to Sahayak home page">
+        <div class="civic-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="52" height="52" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="32" cy="32" r="29" fill="#0B2545" stroke="#D95B16" stroke-width="2.5"/>
+            <circle cx="32" cy="32" r="22" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="2 2"/>
+            <circle cx="32" cy="32" r="15" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+            <circle cx="32" cy="32" r="3.5" fill="#FF9933"/>
+            <g stroke="#FFFFFF" stroke-width="1.2">
+              <line x1="32" y1="17" x2="32" y2="28.5"/>
+              <line x1="32" y1="35.5" x2="32" y2="47"/>
+              <line x1="17" y1="32" x2="28.5" y2="32"/>
+              <line x1="35.5" y1="32" x2="47" y2="32"/>
+              <line x1="21.4" y1="21.4" x2="29.5" y2="29.5"/>
+              <line x1="34.5" y1="34.5" x2="42.6" y2="42.6"/>
+              <line x1="42.6" y1="21.4" x2="34.5" y2="29.5"/>
+              <line x1="29.5" y1="34.5" x2="21.4" y2="42.6"/>
+              <line x1="26.2" y1="18.1" x2="30.6" y2="28.7"/>
+              <line x1="33.4" y1="35.3" x2="37.8" y2="45.9"/>
+              <line x1="18.1" y1="26.2" x2="28.7" y2="30.6"/>
+              <line x1="35.3" y1="33.4" x2="45.9" y2="37.8"/>
+              <line x1="37.8" y1="18.1" x2="33.4" y2="28.7"/>
+              <line x1="30.6" y1="35.3" x2="26.2" y2="45.9"/>
+              <line x1="45.9" y1="26.2" x2="35.3" y2="30.6"/>
+              <line x1="28.7" y1="33.4" x2="18.1" y2="37.8"/>
+            </g>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <h1 class="brand-title">SAHAYAK <span class="brand-hi">सहायक</span></h1>
+            <span class="portal-badge">CITIZEN ADVISORY</span>
+          </div>
+          <p class="brand-subtitle" data-i18n="brand_subtitle">Integrated Central &amp; State Government Scheme Discovery Portal</p>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <div class="helpline-chip">
+          <span class="helpline-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </span>
+          <div>
+            <div class="chip-label" data-i18n="helpline_label">National Citizen Help</div>
+            <div class="chip-value">14567 &bull; 1967 &bull; 14555</div>
+          </div>
+        </div>
+
+        <div class="ai-status-chip" title="Sahayak AI engine is pre-configured and ready">
+          <span class="live-dot" aria-hidden="true"></span>
+          <div>
+            <div class="chip-label" data-i18n="ai_desk">AI Welfare Desk</div>
+            <div class="chip-value" data-i18n="ai_online">Online &bull; 24&times;7</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="primary-nav no-print" aria-label="Primary Navigation">
+    <div class="container nav-inner">
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        Menu
+      </button>
+
+      <ul class="nav-list" id="nav-list">
+        <li><button type="button" class="nav-item active" data-view="home" data-i18n="nav_home">Home</button></li>
+        <li><button type="button" class="nav-item" data-view="profile" data-i18n="nav_profile">Applicant Profile &amp; e-Card</button></li>
+        <li><button type="button" class="nav-item" data-view="eligibility" data-i18n="nav_eligibility">Eligibility Finder</button></li>
+        <li><button type="button" class="nav-item" data-view="report" data-i18n="nav_report">My Scheme Report <span class="nav-count" id="nav-report-count" hidden>0</span></button></li>
+        <li><button type="button" class="nav-item" data-view="documents" data-i18n="nav_documents">Document Checklist</button></li>
+        <li><button type="button" class="nav-item" data-view="assistant" data-i18n="nav_assistant">Ask Sahayak (AI)</button></li>
+        <li><button type="button" class="nav-item" data-view="helpdesk" data-i18n="nav_helpdesk">Helpdesk &amp; FAQs</button></li>
+      </ul>
+
+      <div class="nav-preset">
+        <label for="preset-select" class="sr-only">Load sample citizen profile</label>
+        <select id="preset-select" class="preset-select" aria-label="Load demo citizen profile">
+          <option value="">Load Sample Profile...</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <div class="notice-strip no-print" role="region" aria-label="Public Advisory Notice">
+    <div class="container notice-inner">
+      <span class="notice-badge">ADVISORY</span>
+      <p class="notice-text" data-i18n="notice_text">
+        Citizens are advised <strong>never to pay middlemen or share OTPs</strong> for government scheme registrations. Applications on official portals (pmkisan.gov.in, scholarships.gov.in, myscheme.gov.in) are free or carry only nominal CSC fees. Report fraud at <strong>1930</strong>.
+      </p>
+    </div>
+  </div>
+
+  <main id="main-content" class="main-content">
+
+    <section class="view active" id="view-home" aria-labelledby="hero-heading">
+      <div class="hero-band">
+        <div class="hero-watermark" aria-hidden="true">
+          <svg viewBox="0 0 200 200" width="260" height="260" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="90" fill="none" stroke="white" stroke-width="2"/>
+            <circle cx="100" cy="100" r="65" fill="none" stroke="white" stroke-width="1.5"/>
+            <circle cx="100" cy="100" r="14" fill="none" stroke="white" stroke-width="2"/>
+            <g stroke="white" stroke-width="1.2">
+              <line x1="100" y1="10" x2="100" y2="190"/>
+              <line x1="10" y1="100" x2="190" y2="100"/>
+              <line x1="36" y1="36" x2="164" y2="164"/>
+              <line x1="164" y1="36" x2="36" y2="164"/>
+              <line x1="65" y1="16" x2="135" y2="184"/>
+              <line x1="16" y1="65" x2="184" y2="135"/>
+              <line x1="135" y1="16" x2="65" y2="184"/>
+              <line x1="184" y1="65" x2="16" y2="135"/>
+            </g>
+          </svg>
+        </div>
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <div class="hero-eyebrow" data-i18n="hero_eyebrow">UNIFIED WELFARE DISCOVERY &bull; आपका हक, आपके द्वार</div>
+            <h2 id="hero-heading" class="hero-title" data-i18n="hero_title">Find Central &amp; State Government Schemes Tailored to Your Family</h2>
+            <p class="hero-desc" data-i18n="hero_desc">
+              Enter your household profile once and receive a verified-style advisory report covering direct cash transfers, subsidies, pensions, scholarships, healthcare coverage, required documents, official portals, and weekly action steps.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-saffron btn-lg" data-goto="eligibility" data-i18n="cta_start">
+                Start Eligibility Check &rarr;
+              </button>
+              <button type="button" class="btn btn-outline-white btn-lg" data-goto="profile" data-i18n="cta_card">
+                Generate e-Sahayak Card
+              </button>
+              <button type="button" class="btn btn-ghost-white btn-lg" data-goto="assistant" data-i18n="cta_ask">
+                Ask Sahayak AI
+              </button>
+            </div>
+            <div class="hero-quick-demos">
+              <span class="demo-label" data-i18n="try_demo">Try instant demo profile:</span>
+              <button type="button" class="demo-pill" data-load-preset="ramesh_farmer">Ramesh Kumar (Farmer, UP)</button>
+              <button type="button" class="demo-pill" data-load-preset="sunita_widow">Sunita Devi (Widow, MH)</button>
+              <button type="button" class="demo-pill" data-load-preset="aarav_student">Aarav Ansari (Student, Bihar)</button>
+            </div>
+          </div>
+
+          <div class="hero-panel">
+            <div class="quick-check-card">
+              <div class="qc-header">
+                <span class="qc-tag" data-i18n="quick_tag">QUICK START</span>
+                <h3 data-i18n="quick_title">Check Your Entitlements</h3>
+              </div>
+              <form id="quick-start-form" class="qc-form">
+                <div class="form-group">
+                  <label for="qs-state" data-i18n="label_state">Select State / UT</label>
+                  <select id="qs-state" class="form-control"></select>
+                </div>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="qs-age" data-i18n="label_age">Age</label>
+                    <input type="number" id="qs-age" class="form-control" min="0" max="120" value="28" />
+                  </div>
+                  <div class="form-group">
+                    <label for="qs-gender" data-i18n="label_gender">Gender</label>
+                    <select id="qs-gender" class="form-control">
+                      <option>Male</option>
+                      <option>Female</option>
+                      <option>Transgender</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="qs-income" data-i18n="label_income">Annual Family Income (&#8377;)</label>
+                  <input type="number" id="qs-income" class="form-control" min="0" step="5000" value="120000" />
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" data-i18n="qs_submit">Continue to Full Assessment &rarr;</button>
+              </form>
+              <p class="qc-footnote" data-i18n="qs_note">No registration or API key required. Instant &amp; free.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div class="container stats-grid">
+          <div class="stat-item">
+            <div class="stat-num">36</div>
+            <div class="stat-label" data-i18n="stat_states">States &amp; Union Territories Covered</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">Central + State</div>
+            <div class="stat-label" data-i18n="stat_schemes">Unified Welfare &amp; Subsidy Matching</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">e-Sahayak</div>
+            <div class="stat-label" data-i18n="stat_card">Downloadable Digital Benefits Card</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">24 &times; 7</div>
+            <div class="stat-label" data-i18n="stat_ai">AI Advisory in English &amp; हिन्दी</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="section-heading-row">
+          <div>
+            <h2 class="section-heading" data-i18n="cat_heading">Browse by Citizen Category</h2>
+            <p class="section-subheading" data-i18n="cat_sub">Select a welfare category to pre-fill the Eligibility Finder with relevant needs.</p>
+          </div>
+          <button type="button" class="btn btn-outline" data-goto="eligibility" data-i18n="view_full_form">Open Full Eligibility Form</button>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+
+      <div class="section-alt">
+        <div class="container section-block">
+          <h2 class="section-heading centered" data-i18n="how_heading">How Sahayak Portal Works</h2>
+          <p class="section-subheading centered" data-i18n="how_sub">Three simple steps to discover every scheme and subsidy your family is eligible to receive.</p>
+          <div class="steps-grid">
+            <div class="how-card">
+              <div class="how-step-num">01</div>
+              <h3 data-i18n="step1_title">Create Profile &amp; e-Sahayak Card</h3>
+              <p data-i18n="step1_desc">Add applicant credentials, government ID type, and optional photo to generate your printable Digital Benefits Pass.</p>
+              <button type="button" class="text-link" data-goto="profile">Go to Profile &rarr;</button>
+            </div>
+            <div class="how-card">
+              <div class="how-step-num">02</div>
+              <h3 data-i18n="step2_title">Complete Household Assessment</h3>
+              <p data-i18n="step2_desc">Fill age, state, ration card, income, employment, farmer/MSME details, and priority daily life needs in our guided wizard.</p>
+              <button type="button" class="text-link" data-goto="eligibility">Start Assessment &rarr;</button>
+            </div>
+            <div class="how-card">
+              <div class="how-step-num">03</div>
+              <h3 data-i18n="step3_title">Receive Official-Style Action Plan</h3>
+              <p data-i18n="step3_desc">Get matched schemes, estimated annual benefit value, required document checklist, verified portal links, and AI Q&amp;A support.</p>
+              <button type="button" class="text-link" data-goto="assistant">Explore AI Helpdesk &rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <h2 class="section-heading" data-i18n="portals_heading">Key National Digital Public Services</h2>
+        <div class="quick-links-grid">
+          <a href="https://www.myscheme.gov.in" target="_blank" rel="noopener noreferrer" class="portal-link-card">
+            <strong>myScheme Portal</strong>
+            <span>National platform for Government schemes</span>
+            <span class="ext-url">myscheme.gov.in &#8599;</span>
+          </a>
+          <a href="https://www.digilocker.gov.in" target="_blank" rel="noopener noreferrer" class="portal-link-card">
+            <strong>DigiLocker</strong>
+            <span>Issued digital certificates &amp; ID vault</span>
+            <span class="ext-url">digilocker.gov.in &#8599;</span>
+          </a>
+          <a href="https://web.umang.gov.in" target="_blank" rel="noopener noreferrer" class="portal-link-card">
+            <strong>UMANG Services</strong>
+            <span>Unified mobile app for e-Governance</span>
+            <span class="ext-url">umang.gov.in &#8599;</span>
+          </a>
+          <a href="https://locator.csccloud.in" target="_blank" rel="noopener noreferrer" class="portal-link-card">
+            <strong>CSC Locator</strong>
+            <span>Find nearest Common Service Centre</span>
+            <span class="ext-url">locator.csccloud.in &#8599;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-profile" aria-labelledby="profile-heading">
+      <div class="page-banner no-print">
+        <div class="container">
+          <div class="breadcrumb"><button type="button" class="crumb-link" data-goto="home">Home</button> &nbsp;/&nbsp; <span>Applicant Profile &amp; Digital Benefits Card</span></div>
+          <h2 id="profile-heading" data-i18n="profile_heading">Applicant Identity &amp; Digital Benefits Card</h2>
+          <p data-i18n="profile_sub">Enter applicant credentials below to generate your printable e-Sahayak Benefits Pass. All photo processing stays locally inside your browser.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="profile-layout">
+          <div class="panel-card no-print">
+            <div class="panel-header">
+              <h3 data-i18n="cred_title">Applicant Credentials</h3>
+              <span class="badge badge-info">Step 1 of 2</span>
+            </div>
+            <div class="panel-body">
+              <div class="form-group">
+                <label for="inp-name">Full Name (as per Government ID)</label>
+                <input type="text" id="inp-name" class="form-control" placeholder="e.g. Ramesh Kumar" autocomplete="name" />
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="inp-mobile">Mobile Number</label>
+                  <input type="tel" id="inp-mobile" class="form-control" placeholder="e.g. 9876543210" maxlength="15" />
+                </div>
+                <div class="form-group">
+                  <label for="inp-email">Email Address</label>
+                  <input type="email" id="inp-email" class="form-control" placeholder="e.g. citizen@example.com" />
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="inp-id-type">Government ID Type</label>
+                  <select id="inp-id-type" class="form-control">
+                    <option>Aadhaar Card</option>
+                    <option>PAN Card</option>
+                    <option>Voter ID Card</option>
+                    <option>Ration Card</option>
+                    <option>Passport</option>
+                    <option>Driving License</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="inp-id-val">Government ID Number</label>
+                  <input type="text" id="inp-id-val" class="form-control" placeholder="e.g. 1234-5678-9012" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="inp-photo">Applicant Photograph (Optional)</label>
+                <div class="upload-box">
+                  <input type="file" id="inp-photo" accept="image/png,image/jpeg,image/webp" />
+                  <div class="upload-hint">Upload PNG or JPG (max 5 MB). Processed locally; never stored on external servers.</div>
+                  <button type="button" class="btn btn-sm btn-outline" id="btn-remove-photo" hidden>Remove Photo</button>
+                </div>
+              </div>
+
+              <div class="panel-actions">
+                <button type="button" class="btn btn-outline" id="btn-clear-profile">Clear Fields</button>
+                <button type="button" class="btn btn-primary" data-goto="eligibility">Save &amp; Continue to Eligibility Finder &rarr;</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-preview-column">
+            <div class="panel-card">
+              <div class="panel-header no-print">
+                <h3>e-Sahayak Digital Benefits Card</h3>
+                <span class="badge badge-success">LIVE PREVIEW</span>
+              </div>
+              <div class="panel-body preview-center">
+                <div id="digital-card" class="gov-id-card" aria-label="Digital Benefits Card Preview">
+                  <div class="id-tricolor">
+                    <span class="tri-saffron"></span>
+                    <span class="tri-white"></span>
+                    <span class="tri-green"></span>
+                  </div>
+                  <div class="id-header">
+                    <div class="id-brand">
+                      <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+                        <circle cx="20" cy="20" r="18" fill="#FFFFFF" fill-opacity="0.14" stroke="#FF9933" stroke-width="1.5"/>
+                        <circle cx="20" cy="20" r="9" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+                        <circle cx="20" cy="20" r="2.2" fill="#FF9933"/>
+                        <g stroke="#FFFFFF" stroke-width="1">
+                          <line x1="20" y1="11" x2="20" y2="29"/><line x1="11" y1="20" x2="29" y2="20"/>
+                          <line x1="13.6" y1="13.6" x2="26.4" y2="26.4"/><line x1="26.4" y1="13.6" x2="13.6" y2="26.4"/>
+                        </g>
+                      </svg>
+                      <div>
+                        <div class="id-org">SAHAYAK &bull; सहायक</div>
+                        <div class="id-sub">CITIZEN DIGITAL BENEFITS PASS</div>
+                      </div>
+                    </div>
+                    <span class="id-verified-pill">ACTIVE PROFILE</span>
+                  </div>
+
+                  <div class="id-body">
+                    <div class="id-photo-wrap">
+                      <img id="card-photo" src="" alt="Applicant photo" />
+                      <div class="id-chip" aria-hidden="true"></div>
+                    </div>
+                    <div class="id-details">
+                      <div class="id-field">
+                        <span class="id-lbl">FULL NAME / पूरा नाम</span>
+                        <div class="id-val id-name" id="card-name">APPLICANT NAME</div>
+                      </div>
+                      <div class="id-field">
+                        <span class="id-lbl" id="card-id-label">GOVT ID (Aadhaar Card)</span>
+                        <div class="id-val id-mono" id="card-id-val">XXXX-XXXX-XXXX</div>
+                      </div>
+                      <div class="id-field-row">
+                        <div class="id-field">
+                          <span class="id-lbl">MOBILE</span>
+                          <div class="id-val-sm" id="card-mobile">9876XXXXXX</div>
+                        </div>
+                        <div class="id-field">
+                          <span class="id-lbl">STATE / UT</span>
+                          <div class="id-val-sm" id="card-state">Uttar Pradesh</div>
+                        </div>
+                      </div>
+                      <div class="id-field">
+                        <span class="id-lbl">EMAIL</span>
+                        <div class="id-val-sm id-truncate" id="card-email">not@provided.com</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="id-footer">
+                    <div>
+                      <div class="id-lbl">REFERENCE SIGNATURE</div>
+                      <div class="id-sig" id="card-sig">SHY-IN-0000</div>
+                    </div>
+                    <div class="id-barcode-wrap">
+                      <svg id="card-barcode" viewBox="0 0 120 28" width="120" height="28" aria-label="Card verification barcode"></svg>
+                      <div class="id-barcode-caption">SECURE DIGITAL BENEFITS CARD</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card-action-row no-print">
+                  <button type="button" class="btn btn-primary" id="btn-download-card">Download Card (PNG)</button>
+                  <button type="button" class="btn btn-outline" id="btn-print-card">Print e-Card</button>
+                </div>
+                <p class="preview-note no-print">Advisory identification card generated for personal tracking alongside your Sahayak scheme report. Not a replacement for official Aadhaar/Voter ID.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-eligibility" aria-labelledby="elig-heading">
+      <div class="page-banner no-print">
+        <div class="container">
+          <div class="breadcrumb"><button type="button" class="crumb-link" data-goto="home">Home</button> &nbsp;/&nbsp; <span>Eligibility Finder</span></div>
+          <h2 id="elig-heading" data-i18n="elig_heading">Scheme Eligibility Assessment Form</h2>
+          <p data-i18n="elig_sub">Complete the 5 short sections below. Sahayak AI matches your household against Central &amp; State welfare schemes automatically.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="wizard-stepper" role="tablist" aria-label="Assessment steps">
+          <button type="button" class="wstep active" data-step="0" role="tab" aria-selected="true"><span class="wstep-num">1</span><span class="wstep-label">Personal</span></button>
+          <button type="button" class="wstep" data-step="1" role="tab" aria-selected="false"><span class="wstep-num">2</span><span class="wstep-label">Location &amp; Ration</span></button>
+          <button type="button" class="wstep" data-step="2" role="tab" aria-selected="false"><span class="wstep-num">3</span><span class="wstep-label">Financial</span></button>
+          <button type="button" class="wstep" data-step="3" role="tab" aria-selected="false"><span class="wstep-num">4</span><span class="wstep-label">Education &amp; Work</span></button>
+          <button type="button" class="wstep" data-step="4" role="tab" aria-selected="false"><span class="wstep-num">5</span><span class="wstep-label">Family &amp; Needs</span></button>
+        </div>
+
+        <form id="eligibility-form" class="panel-card" novalidate>
+          <div class="wizard-pane active" data-pane="0">
+            <div class="panel-header">
+              <h3>1. Personal &amp; Demographic Details</h3>
+              <span class="badge badge-info">Required</span>
+            </div>
+            <div class="panel-body grid-3">
+              <div class="form-group">
+                <label for="f-age">Age (Years)</label>
+                <input type="number" id="f-age" class="form-control" min="0" max="120" value="18" />
+              </div>
+              <div class="form-group">
+                <label for="f-gender">Gender</label>
+                <select id="f-gender" class="form-control">
+                  <option>Male</option>
+                  <option>Female</option>
+                  <option>Transgender</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="f-category">Social Category</label>
+                <select id="f-category" class="form-control">
+                  <option>General</option>
+                  <option>OBC</option>
+                  <option>SC</option>
+                  <option>ST</option>
+                  <option>EWS</option>
+                  <option>Minority</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="f-religion">Religion</label>
+                <select id="f-religion" class="form-control">
+                  <option>Hinduism</option>
+                  <option>Islam</option>
+                  <option>Christianity</option>
+                  <option>Sikhism</option>
+                  <option>Buddhism</option>
+                  <option>Jainism</option>
+                  <option>Others</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="f-disability">Disability Status (Divyangjan)</label>
+                <select id="f-disability" class="form-control">
+                  <option>None</option>
+                  <option>Physical</option>
+                  <option>Visual</option>
+                  <option>Hearing</option>
+                  <option>Mental</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="f-marital">Marital Status</label>
+                <select id="f-marital" class="form-control">
+                  <option>Single</option>
+                  <option>Married</option>
+                  <option>Widow</option>
+                  <option>Divorced</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="wizard-pane" data-pane="1">
+            <div class="panel-header">
+              <h3>2. Location &amp; Ration Card Details</h3>
+              <span class="badge badge-info">State Matching</span>
+            </div>
+            <div class="panel-body grid-3">
+              <div class="form-group">
+                <label for="f-state">State / Union Territory</label>
+                <select id="f-state" class="form-control"></select>
+              </div>
+              <div class="form-group">
+                <label for="f-district">District Name</label>
+                <input type="text" id="f-district" class="form-control" placeholder="e.g. Gorakhpur, Pune" />
+              </div>
+              <div class="form-group">
+                <label for="f-area">Area Type</label>
+                <select id="f-area" class="form-control">
+                  <option>Rural</option>
+                  <option>Urban</option>
+                  <option>Tribal</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="f-bpl">BPL (Below Poverty Line) Card Holder?</label>
+                <select id="f-bpl" class="form-control">
+                  <option>No</option>
+                  <option>Yes</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="f-ration">Ration Card Type</label>
+                <select id="f-ration" class="form-control">
+                  <option>None</option>
+                  <option>White</option>
+                  <option>Yellow</option>
+                  <option>Orange</option>
+                  <option>Antyodaya</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="wizard-pane" data-pane="2">
+            <div class="panel-header">
+              <h3>3. Financial &amp; Housing Status</h3>
+              <span class="badge badge-info">Income Thresholds</span>
+            </div>
+            <div class="panel-body">
+              <div class="grid-3">
+                <div class="form-group">
+                  <label for="f-income">Annual Family Income (&#8377;)</label>
+                  <input type="number" id="f-income" class="form-control" min="0" step="5000" value="120000" />
+                  <small class="field-hint" id="income-formatted">&#8377;1,20,000 / year</small>
+                </div>
+                <div class="form-group">
+                  <label for="f-land">Agricultural / Land Ownership</label>
+                  <select id="f-land" class="form-control">
+                    <option>None</option>
+                    <option>Less than 1 acre</option>
+                    <option>1-5 acres</option>
+                    <option>5+ acres</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="f-home">Home Ownership Status</label>
+                  <select id="f-home" class="form-control">
+                    <option>Owned</option>
+                    <option>Rented</option>
+                    <option>Homeless</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="f-bank">Regular Bank Account?</label>
+                  <select id="f-bank" class="form-control">
+                    <option>Yes</option>
+                    <option>No</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="f-jandhan">PM Jan Dhan Account?</label>
+                  <select id="f-jandhan" class="form-control">
+                    <option>No</option>
+                    <option>Yes</option>
+                  </select>
+                </div>
+              </div>
+              <div class="quick-income-row">
+                <span class="qi-label">Quick income slab:</span>
+                <button type="button" class="chip-btn" data-income="36000">&#8377;36k (AAY)</button>
+                <button type="button" class="chip-btn" data-income="75000">&#8377;75k (BPL)</button>
+                <button type="button" class="chip-btn" data-income="180000">&#8377;1.8L (EWS)</button>
+                <button type="button" class="chip-btn" data-income="300000">&#8377;3L</button>
+                <button type="button" class="chip-btn" data-income="600000">&#8377;6L</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="wizard-pane" data-pane="3">
+            <div class="panel-header">
+              <h3>4. Education &amp; Employment Details</h3>
+              <span class="badge badge-info">Scholarships &amp; Livelihood</span>
+            </div>
+            <div class="panel-body">
+              <div class="grid-3">
+                <div class="form-group">
+                  <label for="f-edu">Highest Qualification</label>
+                  <select id="f-edu" class="form-control">
+                    <option>Illiterate</option>
+                    <option>Below Matric</option>
+                    <option>Matric (10th)</option>
+                    <option>Higher Secondary (12th)</option>
+                    <option selected>Graduate</option>
+                    <option>Post Graduate</option>
+                    <option>Professional</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="f-studying">Currently Studying?</label>
+                  <select id="f-studying" class="form-control">
+                    <option>No</option>
+                    <option>Yes</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="f-children-edu">Children's Education Status</label>
+                  <select id="f-children-edu" class="form-control">
+                    <option>Not Applicable</option>
+                    <option>All studying</option>
+                    <option>Some studying</option>
+                    <option>Not studying</option>
+                    <option>None in school age</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="conditional-box" id="box-studying" hidden>
+                <div class="cond-title">Student Details</div>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="f-study-class">Current Class / Course Name</label>
+                    <input type="text" id="f-study-class" class="form-control" placeholder="e.g. B.Sc Physics (1st Year)" />
+                  </div>
+                  <div class="form-group">
+                    <label for="f-study-inst">Institution Type</label>
+                    <select id="f-study-inst" class="form-control">
+                      <option>Govt</option>
+                      <option>Private</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <hr class="divider" />
+
+              <div class="grid-3">
+                <div class="form-group">
+                  <label for="f-employment">Employment Status</label>
+                  <select id="f-employment" class="form-control">
+                    <option>Student</option>
+                    <option>Unemployed</option>
+                    <option>Self-employed</option>
+                    <option>Private job</option>
+                    <option>Govt job</option>
+                    <option>Daily wage worker</option>
+                    <option>Farmer</option>
+                    <option>Migrant worker</option>
+                    <option>Gig worker</option>
+                    <option>MSME owner</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="conditional-box" id="box-farmer" hidden>
+                <div class="cond-title">Farmer / Agricultural Details</div>
+                <div class="grid-3">
+                  <div class="form-group">
+                    <label for="f-farmer-type">Type of Farming</label>
+                    <select id="f-farmer-type" class="form-control">
+                      <option>Marginal (&lt; 1 hectare)</option>
+                      <option>Small (1-2 hectares)</option>
+                      <option>Semi-medium (2-4 hectares)</option>
+                      <option>Medium (4-10 hectares)</option>
+                      <option>Large (&gt; 10 hectares)</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="f-farmer-land">Exact Land Holding Size</label>
+                    <input type="text" id="f-farmer-land" class="form-control" placeholder="e.g. 2 acres" />
+                  </div>
+                  <div class="form-group">
+                    <label for="f-farmer-crops">Primary Crops Grown</label>
+                    <input type="text" id="f-farmer-crops" class="form-control" placeholder="e.g. Rice, Wheat, Sugarcane" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="conditional-box" id="box-msme" hidden>
+                <div class="cond-title">MSME / Business Details</div>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="f-msme-reg">Registered on Udyam / MSME Portal?</label>
+                    <select id="f-msme-reg" class="form-control">
+                      <option>No</option>
+                      <option>Yes</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="f-msme-turnover">Annual Business Turnover (&#8377;)</label>
+                    <input type="number" id="f-msme-turnover" class="form-control" min="0" step="10000" value="0" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wizard-pane" data-pane="4">
+            <div class="panel-header">
+              <h3>5. Household Composition &amp; Daily Life Needs</h3>
+              <span class="badge badge-success">Final Step</span>
+            </div>
+            <div class="panel-body">
+              <div class="grid-3">
+                <div class="form-group">
+                  <label for="f-family-members">Total Family Members</label>
+                  <input type="number" id="f-family-members" class="form-control" min="1" max="30" value="4" />
+                </div>
+                <div class="form-group">
+                  <label for="f-children-count">Number of Children</label>
+                  <input type="number" id="f-children-count" class="form-control" min="0" max="15" value="0" />
+                </div>
+                <div class="form-group" id="group-children-ages" hidden>
+                  <label for="f-children-ages">Ages of Children (comma separated)</label>
+                  <input type="text" id="f-children-ages" class="form-control" placeholder="e.g. 12, 10, 8" />
+                </div>
+                <div class="form-group">
+                  <label for="f-pregnant">Pregnant / Lactating Woman in Family?</label>
+                  <select id="f-pregnant" class="form-control">
+                    <option>No</option>
+                    <option>Yes</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="f-senior">Senior Citizen (60+) in Family?</label>
+                  <select id="f-senior" class="form-control">
+                    <option>No</option>
+                    <option>Yes</option>
+                  </select>
+                </div>
+                <div class="form-group" id="group-senior-age" hidden>
+                  <label for="f-senior-age">Senior Citizen's Age</label>
+                  <input type="number" id="f-senior-age" class="form-control" min="60" max="120" value="65" />
+                </div>
+                <div class="form-group">
+                  <label for="f-single-parent">Single Parent Household?</label>
+                  <select id="f-single-parent" class="form-control">
+                    <option>No</option>
+                    <option>Yes</option>
+                  </select>
+                </div>
+              </div>
+
+              <hr class="divider" />
+
+              <div class="needs-header">
+                <h4>Priority Daily Life Needs (Select all that apply)</h4>
+                <button type="button" class="text-link" id="btn-clear-needs">Clear Selection</button>
+              </div>
+              <div class="needs-grid" id="needs-grid"></div>
+            </div>
+          </div>
+
+          <div class="wizard-footer">
+            <button type="button" class="btn btn-outline" id="btn-prev-step">&larr; Previous Step</button>
+            <div class="wizard-footer-right">
+              <button type="button" class="btn btn-primary" id="btn-next-step">Next Step &rarr;</button>
+              <button type="submit" class="btn btn-saffron btn-lg" id="btn-submit-elig">
+                Find Eligible Schemes (Dhoondhein Schemes)
+              </button>
+            </div>
+          </div>
+        </form>
+        <div id="elig-error" class="alert alert-danger" hidden></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-report" aria-labelledby="report-heading">
+      <div class="page-banner no-print">
+        <div class="container">
+          <div class="breadcrumb"><button type="button" class="crumb-link" data-goto="home">Home</button> &nbsp;/&nbsp; <span>My Scheme Report</span></div>
+          <h2 id="report-heading" data-i18n="report_heading">Personalized Government Scheme Advisory Report</h2>
+          <p data-i18n="report_sub">Detailed Central &amp; State entitlements matched to your profile, with documents, helplines, and official portal links.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div id="report-empty" class="empty-state">
+          <div class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="#134A8E" stroke-width="2">
+              <rect x="8" y="6" width="32" height="36" rx="4"/>
+              <line x1="16" y1="16" x2="32" y2="16"/>
+              <line x1="16" y1="24" x2="32" y2="24"/>
+              <line x1="16" y1="32" x2="26" y2="32"/>
+            </svg>
+          </div>
+          <h3>No Scheme Advisory Report Generated Yet</h3>
+          <p>Complete the Eligibility Finder or load a sample citizen profile to generate your personalized Central &amp; State government scheme report.</p>
+          <div class="empty-actions">
+            <button type="button" class="btn btn-saffron" data-goto="eligibility">Open Eligibility Finder &rarr;</button>
+            <button type="button" class="btn btn-outline" data-load-preset="ramesh_farmer">Try Ramesh Kumar Demo</button>
+          </div>
+        </div>
+
+        <div id="report-content" hidden>
+          <div class="report-meta-bar">
+            <div>
+              <div class="report-ref">REFERENCE ID: <strong id="rep-ref-id">—</strong></div>
+              <div class="report-submeta">
+                Applicant: <strong id="rep-applicant">—</strong> &nbsp;&bull;&nbsp;
+                State: <strong id="rep-state">—</strong> &nbsp;&bull;&nbsp;
+                Generated: <span id="rep-time">—</span>
+              </div>
+            </div>
+            <div class="report-actions no-print">
+              <button type="button" class="btn btn-outline btn-sm" data-goto="eligibility">Modify Profile</button>
+              <button type="button" class="btn btn-outline btn-sm" id="btn-export-md">Download .md</button>
+              <button type="button" class="btn btn-primary btn-sm" id="btn-print-report">Print Official Report</button>
+            </div>
+          </div>
+
+          <div class="benefit-kpi-grid">
+            <div class="kpi-card kpi-green">
+              <div class="kpi-lbl">ESTIMATED MONTHLY BENEFIT</div>
+              <div class="kpi-val" id="kpi-monthly">&#8377;0</div>
+              <div class="kpi-sub">Direct cash &amp; subsidies</div>
+            </div>
+            <div class="kpi-card kpi-blue">
+              <div class="kpi-lbl">ESTIMATED ANNUAL VALUE</div>
+              <div class="kpi-val" id="kpi-annual">&#8377;0</div>
+              <div class="kpi-sub">Recurring yearly support</div>
+            </div>
+            <div class="kpi-card kpi-saffron">
+              <div class="kpi-lbl">HEALTH / INSURANCE COVER</div>
+              <div class="kpi-val" id="kpi-insurance">&#8377;0</div>
+              <div class="kpi-sub">Hospitalization &amp; protection</div>
+            </div>
+            <div class="kpi-card kpi-navy">
+              <div class="kpi-lbl">TOTAL SCHEMES IDENTIFIED</div>
+              <div class="kpi-val" id="kpi-count">0</div>
+              <div class="kpi-sub" id="kpi-breakdown-sub">Central + State + Potential</div>
+            </div>
+          </div>
+
+          <div class="benefit-summary-note" id="rep-summary-note"></div>
+
+          <div class="report-toolbar no-print">
+            <div class="filter-tabs" role="tablist">
+              <button type="button" class="filter-btn active" data-filter="all">All Matches</button>
+              <button type="button" class="filter-btn" data-filter="central">Definitely Qualified</button>
+              <button type="button" class="filter-btn" data-filter="state">State Schemes</button>
+              <button type="button" class="filter-btn" data-filter="might">Worth Checking</button>
+              <button type="button" class="filter-btn" data-filter="saved">Saved (<span id="saved-count">0</span>)</button>
+            </div>
+            <input type="search" id="report-search" class="form-control search-sm" placeholder="Filter schemes by name, ministry, or doc..." />
+          </div>
+
+          <div id="rep-section-central" class="report-section">
+            <h3 class="rep-sec-title">Schemes You Definitely Qualify For <span class="sec-pill sec-pill-green">Central Schemes</span></h3>
+            <div class="scheme-list" id="list-central"></div>
+          </div>
+
+          <div id="rep-section-state" class="report-section">
+            <h3 class="rep-sec-title">State-Specific Schemes — <span id="rep-state-heading">India</span> <span class="sec-pill sec-pill-blue">State Welfare</span></h3>
+            <div class="scheme-list" id="list-state"></div>
+          </div>
+
+          <div id="rep-section-might" class="report-section">
+            <h3 class="rep-sec-title">Schemes Worth Checking <span class="sec-pill sec-pill-amber">Verify Condition</span></h3>
+            <div class="might-grid" id="list-might"></div>
+          </div>
+
+          <div class="report-section" id="rep-section-daily">
+            <h3 class="rep-sec-title">Daily &amp; Monthly Entitlements</h3>
+            <div class="entitlements-grid" id="list-daily"></div>
+          </div>
+
+          <div class="report-section two-col-report">
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>Urgent Action Items (This Week)</h3>
+                <span class="badge badge-danger" id="action-progress-label">0 / 0 Done</span>
+              </div>
+              <div class="panel-body">
+                <div class="progress-track"><div class="progress-fill" id="action-progress-bar"></div></div>
+                <div id="list-actions" class="action-checklist"></div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>Common Mistakes &amp; Scam Alerts</h3>
+                <span class="badge badge-warning">STAY SAFE</span>
+              </div>
+              <div class="panel-body">
+                <div id="list-mistakes" class="mistakes-list"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="report-section">
+            <h3 class="rep-sec-title">Official Apps &amp; Portals to Bookmark</h3>
+            <div class="quick-links-grid" id="list-portals"></div>
+          </div>
+
+          <div class="closing-banner">
+            <p class="closing-quote" id="rep-closing">Aapka haq, aapke dwar! Yeh sab aapka haq hai!</p>
+            <p class="closing-disclaimer">
+              Disclaimer: Generated dynamically by Sahayak AI welfare engine for citizen guidance. Always verify current eligibility criteria and submit applications strictly through official <strong>.gov.in</strong> portals or authorized Common Service Centres (CSCs).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-documents" aria-labelledby="docs-heading">
+      <div class="page-banner no-print">
+        <div class="container">
+          <div class="breadcrumb"><button type="button" class="crumb-link" data-goto="home">Home</button> &nbsp;/&nbsp; <span>Document Checklist</span></div>
+          <h2 id="docs-heading" data-i18n="docs_heading">Consolidated Document Readiness Checklist</h2>
+          <p data-i18n="docs_sub">Track every certificate and proof required across your matched schemes before visiting a CSC or applying online.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div id="docs-empty" class="empty-state">
+          <h3>Generate a Scheme Report First</h3>
+          <p>Once your schemes are matched, Sahayak automatically compiles every unique document required into an interactive checklist here.</p>
+          <button type="button" class="btn btn-saffron" data-goto="eligibility">Start Eligibility Check &rarr;</button>
+        </div>
+        <div id="docs-content" hidden>
+          <div class="panel-card">
+            <div class="panel-header">
+              <div>
+                <h3>Required Documents Tracker</h3>
+                <p class="panel-sub-inline">Tick off documents you already have ready (saved automatically in your browser).</p>
+              </div>
+              <span class="badge badge-success" id="docs-progress-badge">0 / 0 Ready</span>
+            </div>
+            <div class="panel-body">
+              <div class="progress-track"><div class="progress-fill" id="docs-progress-bar"></div></div>
+              <div id="docs-list" class="docs-checklist-grid"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card mt-24">
+          <div class="panel-header">
+            <h3>How to Obtain Common Official Certificates Quickly</h3>
+          </div>
+          <div class="panel-body grid-3">
+            <div class="doc-guide-box">
+              <strong>Income / Caste / Residence Certificate</strong>
+              <p>Apply via your State e-District / RTPS portal (or DigiLocker sync) using Aadhaar, ration card, and self-declaration.</p>
+            </div>
+            <div class="doc-guide-box">
+              <strong>e-KYC &amp; Bank Aadhaar Seeding</strong>
+              <p>Visit your bank branch or CSC for NPCI DBT mapping so subsidies like PM-KISAN &amp; pensions credit without failure.</p>
+            </div>
+            <div class="doc-guide-box">
+              <strong>UDID Disability Card</strong>
+              <p>Register online at swavlambancard.gov.in with medical board certificate for nationwide railway, pension &amp; aid access.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-assistant" aria-labelledby="assistant-heading">
+      <div class="page-banner no-print">
+        <div class="container">
+          <div class="breadcrumb"><button type="button" class="crumb-link" data-goto="home">Home</button> &nbsp;/&nbsp; <span>Ask Sahayak (AI)</span></div>
+          <h2 id="assistant-heading" data-i18n="assistant_heading">Ask Sahayak — 24&times;7 Citizen Welfare Assistant</h2>
+          <p data-i18n="assistant_sub">Ask follow-up questions in English, Hindi, or Hinglish about application steps, required documents, deadlines, or CSC charges.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="assistant-layout">
+          <div class="panel-card chat-panel">
+            <div class="panel-header">
+              <div class="chat-header-title">
+                <span class="live-dot" aria-hidden="true"></span>
+                <h3>Sahayak AI Welfare Desk</h3>
+              </div>
+              <button type="button" class="btn btn-sm btn-outline" id="btn-clear-chat">New Conversation</button>
+            </div>
+            <div class="chat-messages" id="chat-messages" aria-live="polite">
+              <div class="chat-msg assistant">
+                <div class="msg-avatar">S</div>
+                <div class="msg-bubble">
+                  <strong>Namaste! Welcome to Sahayak AI Helpdesk.</strong><br />
+                  I can explain government schemes in simple English or Hindi, guide you through online/CSC application steps, check required documents, and help you avoid middlemen scams. How can I assist you today?
+                </div>
+              </div>
+            </div>
+            <form id="chat-form" class="chat-input-row">
+              <label for="chat-input" class="sr-only">Type your question</label>
+              <input type="text" id="chat-input" class="form-control" placeholder="Ask about PM-KISAN, Ayushman card, scholarships, documents (English / हिन्दी)..." autocomplete="off" />
+              <button type="submit" class="btn btn-primary" id="btn-send-chat">Send</button>
+            </form>
+          </div>
+
+          <aside class="assistant-sidebar">
+            <div class="panel-card">
+              <div class="panel-header"><h3>Suggested Questions</h3></div>
+              <div class="panel-body suggested-list">
+                <button type="button" class="suggest-btn" data-q="Which schemes from my profile give the highest immediate cash benefit?">Highest immediate benefit schemes?</button>
+                <button type="button" class="suggest-btn" data-q="Explain my top eligible schemes in simple Hindi (हिन्दी में समझाएं)।">Explain schemes in simple Hindi</button>
+                <button type="button" class="suggest-btn" data-q="What documents should I carry to a CSC center and what is the official fee?">CSC documents &amp; official fees</button>
+                <button type="button" class="suggest-btn" data-q="How do I check if my bank account is Aadhaar-seeded for DBT transfers?">Check Aadhaar DBT bank seeding</button>
+                <button type="button" class="suggest-btn" data-q="What common scams should citizens watch out for when applying for welfare schemes?">How to avoid scheme scams</button>
+              </div>
+            </div>
+
+            <div class="panel-card mt-16">
+              <div class="panel-header"><h3>Active Context</h3></div>
+              <div class="panel-body ctx-summary" id="chat-context-box">
+                No profile loaded yet. You can still ask general scheme questions, or run the Eligibility Finder for personalized guidance.
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-helpdesk" aria-labelledby="helpdesk-heading">
+      <div class="page-banner no-print">
+        <div class="container">
+          <div class="breadcrumb"><button type="button" class="crumb-link" data-goto="home">Home</button> &nbsp;/&nbsp; <span>Helpdesk &amp; FAQs</span></div>
+          <h2 id="helpdesk-heading" data-i18n="helpdesk_heading">Toll-Free Helplines &amp; Frequently Asked Questions</h2>
+          <p data-i18n="helpdesk_sub">Verified national citizen helpline directory and guidance on safe government scheme applications.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="panel-card">
+          <div class="panel-header">
+            <h3>National Toll-Free Helpline Directory</h3>
+            <span class="badge badge-info">Official Numbers</span>
+          </div>
+          <div class="table-wrap">
+            <table class="gov-table">
+              <thead>
+                <tr>
+                  <th>Scheme / Service</th>
+                  <th>Ministry / Department</th>
+                  <th>Helpline Number</th>
+                  <th>Support Hours</th>
+                  <th>Official Portal</th>
+                </tr>
+              </thead>
+              <tbody id="helplines-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel-card mt-24">
+          <div class="panel-header">
+            <h3>Frequently Asked Questions (FAQs)</h3>
+          </div>
+          <div class="panel-body" id="faqs-container"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="portal-footer no-print">
+    <div class="container footer-grid">
+      <div>
+        <h4>SAHAYAK Portal</h4>
+        <p class="footer-about">
+          An integrated AI-powered citizen welfare advisory portal helping Indian families discover Central &amp; State schemes, subsidies, scholarships, and entitlements easily and free of cost.
+        </p>
+        <p class="footer-tagline">आपका हक, आपके द्वार &bull; Yeh sab aapka haq hai!</p>
+      </div>
+      <div>
+        <h4>Citizen Services</h4>
+        <ul>
+          <li><button type="button" class="footer-link" data-goto="profile">e-Sahayak Benefits Card</button></li>
+          <li><button type="button" class="footer-link" data-goto="eligibility">Scheme Eligibility Finder</button></li>
+          <li><button type="button" class="footer-link" data-goto="documents">Document Readiness Checklist</button></li>
+          <li><button type="button" class="footer-link" data-goto="assistant">24&times;7 AI Welfare Assistant</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Official National Portals</h4>
+        <ul>
+          <li><a href="https://www.india.gov.in" target="_blank" rel="noopener noreferrer">National Portal of India</a></li>
+          <li><a href="https://www.myscheme.gov.in" target="_blank" rel="noopener noreferrer">myScheme Portal</a></li>
+          <li><a href="https://pgportal.gov.in" target="_blank" rel="noopener noreferrer">CPGRAMS Grievance Portal</a></li>
+          <li><a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer">Cybercrime Reporting (1930)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help &amp; Accessibility</h4>
+        <ul>
+          <li><button type="button" class="footer-link" data-goto="helpdesk">Toll-Free Helpline Directory</button></li>
+          <li><button type="button" class="footer-link" data-goto="helpdesk">Frequently Asked Questions</button></li>
+          <li><a href="https://locator.csccloud.in" target="_blank" rel="noopener noreferrer">Nearest CSC Center Locator</a></li>
+          <li><span class="footer-meta">Powered by Sahayak AI Engine</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>Sahayak is an independent AI-assisted citizen advisory tool. Final verification &amp; applications must be completed on official <strong>.gov.in</strong> portals or authorized CSCs.</span>
+        <span>Last Updated: <strong id="footer-date">—</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="loading-overlay" id="loading-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="loading-title">
+    <div class="loading-modal">
+      <div class="spinner-ring" aria-hidden="true"></div>
+      <h3 id="loading-title">Analyzing Citizen Eligibility...</h3>
+      <p id="loading-stage">Reviewing Central Ministry schemes and subsidy rules</p>
+      <div class="loading-steps">
+        <div class="lstep active" id="lstep-1">1. Scanning Central Welfare Ministries</div>
+        <div class="lstep" id="lstep-2">2. Checking State-Specific Schemes</div>
+        <div class="lstep" id="lstep-3">3. Calculating Estimated Annual Benefit</div>
+        <div class="lstep" id="lstep-4">4. Preparing Action Plan &amp; Documents</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
